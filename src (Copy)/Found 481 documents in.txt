@@ -1,0 +1,2893 @@
+--- Found 481 documents in Chroma DB ---
+
+🔹 Document #1
+ID: c96134b5-8cdb-49dd-bedf-f5b99f941d99
+Text: Snoopy's first attendance: 03 January 2017
+The total cost of all the invoices is: $4320.00
+The total number of all the invoices is: 96
+Years attended: 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024
+Most common day: Sunday
+Longest gap between visits: 17.0 days
+Metadata: {'type': 'summary'}
+------------------------------------------------------------
+🔹 Document #2
+ID: 03feddf8-bf8f-4658-9c11-686e5b1f06dd
+Text: Invoice Number: INV-2017-01
+Month: January 2017
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'January', 'year': 2017, 'invoice_number': 'INV-2017-01', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #3
+ID: 46087206-9341-44f1-afcb-6d4b322a100b
+Text: Invoice Number: INV-2017-02
+Month: February 2017
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2017-02', 'month': 'February', 'type': 'invoice', 'year': 2017}
+------------------------------------------------------------
+🔹 Document #4
+ID: 62c76b08-09b8-4d78-8b7d-33889d963f52
+Text: Invoice Number: INV-2017-03
+Month: March 2017
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'March', 'type': 'invoice', 'invoice_number': 'INV-2017-03', 'year': 2017}
+------------------------------------------------------------
+🔹 Document #5
+ID: 08e04e64-6cf5-47ab-8034-1d77ad140f33
+Text: Invoice Number: INV-2017-04
+Month: April 2017
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'April', 'invoice_number': 'INV-2017-04', 'year': 2017, 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #6
+ID: 34fac7e2-4cda-4c82-a548-151d53292292
+Text: Invoice Number: INV-2017-05
+Month: May 2017
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2017, 'invoice_number': 'INV-2017-05', 'type': 'invoice', 'month': 'May'}
+------------------------------------------------------------
+🔹 Document #7
+ID: d4f7bafd-58e1-430f-bcf4-a46b318cedad
+Text: Invoice Number: INV-2017-06
+Month: June 2017
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2017, 'type': 'invoice', 'invoice_number': 'INV-2017-06', 'month': 'June'}
+------------------------------------------------------------
+🔹 Document #8
+ID: faad6f8a-10a2-4b3b-9421-84f4fd134d79
+Text: Invoice Number: INV-2017-07
+Month: July 2017
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'July', 'year': 2017, 'invoice_number': 'INV-2017-07', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #9
+ID: f6b5dec7-fbb2-4a99-b709-0f90cde67a0e
+Text: Invoice Number: INV-2017-08
+Month: August 2017
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'August', 'type': 'invoice', 'invoice_number': 'INV-2017-08', 'year': 2017}
+------------------------------------------------------------
+🔹 Document #10
+ID: efce30cb-a747-4740-82e0-076b02f813ae
+Text: Invoice Number: INV-2017-09
+Month: September 2017
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2017-09', 'year': 2017, 'month': 'September', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #11
+ID: e36c6772-0bd3-4203-8377-fb9e9639c44f
+Text: Invoice Number: INV-2017-10
+Month: October 2017
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2017, 'month': 'October', 'invoice_number': 'INV-2017-10', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #12
+ID: 40f5e97d-941d-4765-ace3-608bdd2b38ef
+Text: Invoice Number: INV-2017-11
+Month: November 2017
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'November', 'type': 'invoice', 'invoice_number': 'INV-2017-11', 'year': 2017}
+------------------------------------------------------------
+🔹 Document #13
+ID: 5798367d-7081-4981-bc67-d165b94d5678
+Text: Invoice Number: INV-2017-12
+Month: December 2017
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'December', 'type': 'invoice', 'year': 2017, 'invoice_number': 'INV-2017-12'}
+------------------------------------------------------------
+🔹 Document #14
+ID: 27752600-3082-4017-8825-2d2f0caaf12f
+Text: Invoice Number: INV-2018-01
+Month: January 2018
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'month': 'January', 'invoice_number': 'INV-2018-01', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #15
+ID: 68e9e07c-492d-4abd-a7da-78414d1d02f0
+Text: Invoice Number: INV-2018-02
+Month: February 2018
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'February', 'invoice_number': 'INV-2018-02', 'type': 'invoice', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #16
+ID: 08631261-4485-4755-bff1-2345c9ea2abd
+Text: Invoice Number: INV-2018-03
+Month: March 2018
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2018, 'month': 'March', 'invoice_number': 'INV-2018-03', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #17
+ID: 0e6b9149-f340-4bf5-a142-6ac381cd5c4b
+Text: Invoice Number: INV-2018-04
+Month: April 2018
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2018-04', 'month': 'April', 'type': 'invoice', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #18
+ID: 70246fbc-fa7f-4e18-b85f-e6c3ba667fdd
+Text: Invoice Number: INV-2018-05
+Month: May 2018
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2018, 'invoice_number': 'INV-2018-05', 'month': 'May', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #19
+ID: 1b1d64d8-628a-4f8d-a498-13c3d44c0335
+Text: Invoice Number: INV-2018-06
+Month: June 2018
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2018-06', 'year': 2018, 'type': 'invoice', 'month': 'June'}
+------------------------------------------------------------
+🔹 Document #20
+ID: 3e73439c-fa6f-470e-b817-d8a357523642
+Text: Invoice Number: INV-2018-07
+Month: July 2018
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2018, 'type': 'invoice', 'month': 'July', 'invoice_number': 'INV-2018-07'}
+------------------------------------------------------------
+🔹 Document #21
+ID: 120e54d2-3bc1-4fb2-b356-ee87fc71a34a
+Text: Invoice Number: INV-2018-08
+Month: August 2018
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2018-08', 'type': 'invoice', 'month': 'August', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #22
+ID: 99ed55ef-4e25-4883-81a6-a7fceefa2535
+Text: Invoice Number: INV-2018-09
+Month: September 2018
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'month': 'September', 'invoice_number': 'INV-2018-09', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #23
+ID: 972ce918-76e5-49ce-bc36-cac071c32ff2
+Text: Invoice Number: INV-2018-10
+Month: October 2018
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'October', 'year': 2018, 'invoice_number': 'INV-2018-10', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #24
+ID: 3df5304f-96a1-4f7f-a03c-70db87f4dbaa
+Text: Invoice Number: INV-2018-11
+Month: November 2018
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2018, 'invoice_number': 'INV-2018-11', 'month': 'November', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #25
+ID: 1a645988-21ba-458a-ae7a-eedb5a5e2465
+Text: Invoice Number: INV-2018-12
+Month: December 2018
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'December', 'type': 'invoice', 'invoice_number': 'INV-2018-12', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #26
+ID: 56ef1764-09ac-4ac5-afc9-cbdb31c766f7
+Text: Invoice Number: INV-2019-01
+Month: January 2019
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'year': 2019, 'month': 'January', 'invoice_number': 'INV-2019-01'}
+------------------------------------------------------------
+🔹 Document #27
+ID: b548b480-b4c4-4151-8b1f-9208bb59eee7
+Text: Invoice Number: INV-2019-02
+Month: February 2019
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2019-02', 'month': 'February', 'type': 'invoice', 'year': 2019}
+------------------------------------------------------------
+🔹 Document #28
+ID: e3d0e03a-c0e3-4e91-87cc-ffd01b02790d
+Text: Invoice Number: INV-2019-03
+Month: March 2019
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2019, 'month': 'March', 'type': 'invoice', 'invoice_number': 'INV-2019-03'}
+------------------------------------------------------------
+🔹 Document #29
+ID: b6ae66cd-fbbc-4a1a-845a-88d66c527477
+Text: Invoice Number: INV-2019-04
+Month: April 2019
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'month': 'April', 'year': 2019, 'invoice_number': 'INV-2019-04'}
+------------------------------------------------------------
+🔹 Document #30
+ID: 29ddbc4f-226b-4483-b906-755d7ae7f7bb
+Text: Invoice Number: INV-2019-05
+Month: May 2019
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2019-05', 'month': 'May', 'type': 'invoice', 'year': 2019}
+------------------------------------------------------------
+🔹 Document #31
+ID: 54dae34e-6ad8-482d-b0ed-ce7ce4cc75bc
+Text: Invoice Number: INV-2019-06
+Month: June 2019
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'June', 'year': 2019, 'invoice_number': 'INV-2019-06', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #32
+ID: 797207f8-c64f-4cf4-b232-40b49f0c0bc0
+Text: Invoice Number: INV-2019-07
+Month: July 2019
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'July', 'invoice_number': 'INV-2019-07', 'type': 'invoice', 'year': 2019}
+------------------------------------------------------------
+🔹 Document #33
+ID: 8b114c73-0c2f-497e-8226-ddfa77b16245
+Text: Invoice Number: INV-2019-08
+Month: August 2019
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'month': 'August', 'year': 2019, 'invoice_number': 'INV-2019-08'}
+------------------------------------------------------------
+🔹 Document #34
+ID: d4669b0d-5743-485f-acfb-ea23828cf62a
+Text: Invoice Number: INV-2019-09
+Month: September 2019
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2019-09', 'type': 'invoice', 'month': 'September', 'year': 2019}
+------------------------------------------------------------
+🔹 Document #35
+ID: eb0cad30-7bde-4045-a903-a31aca00e7a6
+Text: Invoice Number: INV-2019-10
+Month: October 2019
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'October', 'year': 2019, 'type': 'invoice', 'invoice_number': 'INV-2019-10'}
+------------------------------------------------------------
+🔹 Document #36
+ID: f38a537b-94e3-4fe9-bac3-461d9396275c
+Text: Invoice Number: INV-2019-11
+Month: November 2019
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2019-11', 'month': 'November', 'year': 2019, 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #37
+ID: 45bc4781-7149-4fef-b9d3-be08c3631ee9
+Text: Invoice Number: INV-2019-12
+Month: December 2019
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'invoice_number': 'INV-2019-12', 'month': 'December', 'year': 2019}
+------------------------------------------------------------
+🔹 Document #38
+ID: 1f06840f-1dd5-4894-aa97-97d5d6965264
+Text: Invoice Number: INV-2020-01
+Month: January 2020
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'invoice_number': 'INV-2020-01', 'month': 'January', 'year': 2020}
+------------------------------------------------------------
+🔹 Document #39
+ID: a2efc9cb-fd61-49c7-9999-49d5ffc93ce1
+Text: Invoice Number: INV-2020-02
+Month: February 2020
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'February', 'year': 2020, 'type': 'invoice', 'invoice_number': 'INV-2020-02'}
+------------------------------------------------------------
+🔹 Document #40
+ID: a39b6e3c-3aef-4991-b728-6af410509abf
+Text: Invoice Number: INV-2020-03
+Month: March 2020
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2020, 'month': 'March', 'invoice_number': 'INV-2020-03', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #41
+ID: 24319148-c4ef-4ee3-b498-18a42a0d39b2
+Text: Invoice Number: INV-2020-04
+Month: April 2020
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2020, 'invoice_number': 'INV-2020-04', 'type': 'invoice', 'month': 'April'}
+------------------------------------------------------------
+🔹 Document #42
+ID: 939528da-f583-44a9-8075-6bed03f53b4e
+Text: Invoice Number: INV-2020-05
+Month: May 2020
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2020-05', 'month': 'May', 'year': 2020, 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #43
+ID: 0305cecb-7215-45c2-9ba0-ba4a9a0d34f6
+Text: Invoice Number: INV-2020-06
+Month: June 2020
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'invoice_number': 'INV-2020-06', 'month': 'June', 'year': 2020}
+------------------------------------------------------------
+🔹 Document #44
+ID: d251012e-5622-4a59-8077-d1af1a60e427
+Text: Invoice Number: INV-2020-07
+Month: July 2020
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2020, 'month': 'July', 'invoice_number': 'INV-2020-07', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #45
+ID: ef2b0987-47b3-4d29-b00d-97c2080e03cf
+Text: Invoice Number: INV-2020-08
+Month: August 2020
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'month': 'August', 'invoice_number': 'INV-2020-08', 'year': 2020}
+------------------------------------------------------------
+🔹 Document #46
+ID: 1dc7ad04-696d-44f0-980e-073bba468b6d
+Text: Invoice Number: INV-2020-09
+Month: September 2020
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2020, 'invoice_number': 'INV-2020-09', 'type': 'invoice', 'month': 'September'}
+------------------------------------------------------------
+🔹 Document #47
+ID: f9131f45-8bba-473f-868a-4b751d26c631
+Text: Invoice Number: INV-2020-10
+Month: October 2020
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'October', 'type': 'invoice', 'year': 2020, 'invoice_number': 'INV-2020-10'}
+------------------------------------------------------------
+🔹 Document #48
+ID: 050a86ea-3dc7-477e-96aa-023a3a6c24cf
+Text: Invoice Number: INV-2020-11
+Month: November 2020
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2020, 'invoice_number': 'INV-2020-11', 'month': 'November', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #49
+ID: 8d223aaf-11b4-4e6a-81fe-086b642540c3
+Text: Invoice Number: INV-2020-12
+Month: December 2020
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'invoice_number': 'INV-2020-12', 'month': 'December', 'year': 2020}
+------------------------------------------------------------
+🔹 Document #50
+ID: 3dc5aa3a-1b7c-43f5-833e-73eaa094b97f
+Text: Invoice Number: INV-2021-01
+Month: January 2021
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2021, 'month': 'January', 'type': 'invoice', 'invoice_number': 'INV-2021-01'}
+------------------------------------------------------------
+🔹 Document #51
+ID: 794b3d4e-6c71-449d-a99a-32474776bcb9
+Text: Invoice Number: INV-2021-02
+Month: February 2021
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'February', 'invoice_number': 'INV-2021-02', 'type': 'invoice', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #52
+ID: 09a391b1-3402-45a7-ba08-9d76a86c541f
+Text: Invoice Number: INV-2021-03
+Month: March 2021
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2021-03', 'month': 'March', 'year': 2021, 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #53
+ID: 92dfa1cb-512e-4078-950e-5057b69da7ae
+Text: Invoice Number: INV-2021-04
+Month: April 2021
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2021-04', 'year': 2021, 'month': 'April', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #54
+ID: 79e5a47d-4c01-47a8-a023-6e44228cb5eb
+Text: Invoice Number: INV-2021-05
+Month: May 2021
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'May', 'type': 'invoice', 'invoice_number': 'INV-2021-05', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #55
+ID: 4fdbf5d5-a598-44cd-8351-f889fd9eb926
+Text: Invoice Number: INV-2021-06
+Month: June 2021
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'June', 'year': 2021, 'type': 'invoice', 'invoice_number': 'INV-2021-06'}
+------------------------------------------------------------
+🔹 Document #56
+ID: 0ef4ccab-8bcb-47a0-b74d-d205de1cf800
+Text: Invoice Number: INV-2021-07
+Month: July 2021
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2021-07', 'type': 'invoice', 'month': 'July', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #57
+ID: 96c24cbf-7436-40f4-ae2e-23907545093b
+Text: Invoice Number: INV-2021-08
+Month: August 2021
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2021-08', 'month': 'August', 'year': 2021, 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #58
+ID: 0b096860-5c73-4d59-a7c0-77de08c1bb61
+Text: Invoice Number: INV-2021-09
+Month: September 2021
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2021-09', 'type': 'invoice', 'month': 'September', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #59
+ID: 7ceca88c-4a43-4a1f-9713-d096b6ad82cb
+Text: Invoice Number: INV-2021-10
+Month: October 2021
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2021-10', 'year': 2021, 'month': 'October', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #60
+ID: 931237a9-5ca5-447b-91e1-0168ed6c233c
+Text: Invoice Number: INV-2021-11
+Month: November 2021
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'invoice_number': 'INV-2021-11', 'year': 2021, 'month': 'November'}
+------------------------------------------------------------
+🔹 Document #61
+ID: d4a904ce-eb08-484e-a396-fcb46a4bbb28
+Text: Invoice Number: INV-2021-12
+Month: December 2021
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2021, 'type': 'invoice', 'month': 'December', 'invoice_number': 'INV-2021-12'}
+------------------------------------------------------------
+🔹 Document #62
+ID: e7ba2de4-3b9e-447a-a4d5-42aa3b3cd960
+Text: Invoice Number: INV-2022-01
+Month: January 2022
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2022, 'invoice_number': 'INV-2022-01', 'month': 'January', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #63
+ID: 471d43ed-4f04-4692-ba2d-3529fb3a6692
+Text: Invoice Number: INV-2022-02
+Month: February 2022
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2022-02', 'type': 'invoice', 'month': 'February', 'year': 2022}
+------------------------------------------------------------
+🔹 Document #64
+ID: f58232b8-1f36-4efd-829b-ed274e18fcea
+Text: Invoice Number: INV-2022-03
+Month: March 2022
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'year': 2022, 'invoice_number': 'INV-2022-03', 'month': 'March'}
+------------------------------------------------------------
+🔹 Document #65
+ID: 6b41a8fa-45ac-46b6-aec3-aadc98f1f8c5
+Text: Invoice Number: INV-2022-04
+Month: April 2022
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2022, 'invoice_number': 'INV-2022-04', 'type': 'invoice', 'month': 'April'}
+------------------------------------------------------------
+🔹 Document #66
+ID: 07f60b02-4a50-4624-8979-3e5b775d1d48
+Text: Invoice Number: INV-2022-05
+Month: May 2022
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'invoice_number': 'INV-2022-05', 'month': 'May', 'year': 2022}
+------------------------------------------------------------
+🔹 Document #67
+ID: d15f7a52-f840-4ddf-ab91-c8c62fa133ae
+Text: Invoice Number: INV-2022-06
+Month: June 2022
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'June', 'type': 'invoice', 'year': 2022, 'invoice_number': 'INV-2022-06'}
+------------------------------------------------------------
+🔹 Document #68
+ID: fc21c38a-1998-450f-ae0a-472bc5ee66f4
+Text: Invoice Number: INV-2022-07
+Month: July 2022
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2022-07', 'year': 2022, 'type': 'invoice', 'month': 'July'}
+------------------------------------------------------------
+🔹 Document #69
+ID: 8c26831e-1d6d-46da-8d85-37778748d062
+Text: Invoice Number: INV-2022-08
+Month: August 2022
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2022, 'type': 'invoice', 'month': 'August', 'invoice_number': 'INV-2022-08'}
+------------------------------------------------------------
+🔹 Document #70
+ID: f2278552-1f0c-4fd6-9b55-b1ed12b68da2
+Text: Invoice Number: INV-2022-09
+Month: September 2022
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'invoice_number': 'INV-2022-09', 'year': 2022, 'month': 'September'}
+------------------------------------------------------------
+🔹 Document #71
+ID: b23515c3-7706-4eea-9185-f67b03d56755
+Text: Invoice Number: INV-2022-10
+Month: October 2022
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2022, 'invoice_number': 'INV-2022-10', 'month': 'October', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #72
+ID: aaca8b73-cd71-4aef-8e76-cc0e15f58468
+Text: Invoice Number: INV-2022-11
+Month: November 2022
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'invoice_number': 'INV-2022-11', 'month': 'November', 'year': 2022}
+------------------------------------------------------------
+🔹 Document #73
+ID: 49d020cb-085f-440d-b587-0ed7e63d7809
+Text: Invoice Number: INV-2022-12
+Month: December 2022
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'year': 2022, 'month': 'December', 'invoice_number': 'INV-2022-12'}
+------------------------------------------------------------
+🔹 Document #74
+ID: ab7c7361-5d2f-4b58-8530-560b15935d94
+Text: Invoice Number: INV-2023-01
+Month: January 2023
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'January', 'type': 'invoice', 'invoice_number': 'INV-2023-01', 'year': 2023}
+------------------------------------------------------------
+🔹 Document #75
+ID: 13799c26-bfe8-48c3-83d5-7a1ee63fbcae
+Text: Invoice Number: INV-2023-02
+Month: February 2023
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2023, 'invoice_number': 'INV-2023-02', 'type': 'invoice', 'month': 'February'}
+------------------------------------------------------------
+🔹 Document #76
+ID: 84c62797-b3a9-47c0-b0e3-30eaf1693a95
+Text: Invoice Number: INV-2023-03
+Month: March 2023
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2023, 'month': 'March', 'invoice_number': 'INV-2023-03', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #77
+ID: 9d18b894-73e6-4e1c-8c35-cb9e2e00f348
+Text: Invoice Number: INV-2023-04
+Month: April 2023
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'April', 'year': 2023, 'type': 'invoice', 'invoice_number': 'INV-2023-04'}
+------------------------------------------------------------
+🔹 Document #78
+ID: 430d2a99-1f81-4685-818d-8869a0b8a590
+Text: Invoice Number: INV-2023-05
+Month: May 2023
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2023-05', 'year': 2023, 'month': 'May', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #79
+ID: 5a316fb3-be03-4f26-8895-7bc64826ffd1
+Text: Invoice Number: INV-2023-06
+Month: June 2023
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2023-06', 'type': 'invoice', 'year': 2023, 'month': 'June'}
+------------------------------------------------------------
+🔹 Document #80
+ID: 53b54db3-1138-406f-b2e7-9907cfbbeeb8
+Text: Invoice Number: INV-2023-07
+Month: July 2023
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'month': 'July', 'year': 2023, 'invoice_number': 'INV-2023-07'}
+------------------------------------------------------------
+🔹 Document #81
+ID: 1ff71a25-34ff-4f61-b68c-d2a0855c7596
+Text: Invoice Number: INV-2023-08
+Month: August 2023
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'month': 'August', 'invoice_number': 'INV-2023-08', 'year': 2023}
+------------------------------------------------------------
+🔹 Document #82
+ID: 513aa6c0-a251-492b-bb9e-2f7e1c368bbc
+Text: Invoice Number: INV-2023-09
+Month: September 2023
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2023, 'month': 'September', 'invoice_number': 'INV-2023-09', 'type': 'invoice'}
+------------------------------------------------------------
+🔹 Document #83
+ID: a3ce31a6-03da-4b73-99d8-7d1c85874094
+Text: Invoice Number: INV-2023-10
+Month: October 2023
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'invoice_number': 'INV-2023-10', 'year': 2023, 'month': 'October'}
+------------------------------------------------------------
+🔹 Document #84
+ID: e3471e99-604c-4fc7-9cd1-37f4d187613d
+Text: Invoice Number: INV-2023-11
+Month: November 2023
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'November', 'year': 2023, 'type': 'invoice', 'invoice_number': 'INV-2023-11'}
+------------------------------------------------------------
+🔹 Document #85
+ID: 811da78b-068e-4c69-bd08-f890d39f877b
+Text: Invoice Number: INV-2023-12
+Month: December 2023
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2023-12', 'year': 2023, 'type': 'invoice', 'month': 'December'}
+------------------------------------------------------------
+🔹 Document #86
+ID: d3209687-c535-4c1d-bfab-4dfebf966fc9
+Text: Invoice Number: INV-2024-01
+Month: January 2024
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'January', 'type': 'invoice', 'year': 2024, 'invoice_number': 'INV-2024-01'}
+------------------------------------------------------------
+🔹 Document #87
+ID: 520a1d8b-81ed-4cf7-a502-a26894aebb42
+Text: Invoice Number: INV-2024-02
+Month: February 2024
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'invoice_number': 'INV-2024-02', 'month': 'February', 'year': 2024}
+------------------------------------------------------------
+🔹 Document #88
+ID: be4385fe-77cf-40f5-ae4a-f7324295526c
+Text: Invoice Number: INV-2024-03
+Month: March 2024
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'March', 'year': 2024, 'type': 'invoice', 'invoice_number': 'INV-2024-03'}
+------------------------------------------------------------
+🔹 Document #89
+ID: f3ae7bdf-20d3-4ed1-8e92-895cc90f7273
+Text: Invoice Number: INV-2024-04
+Month: April 2024
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2024-04', 'type': 'invoice', 'year': 2024, 'month': 'April'}
+------------------------------------------------------------
+🔹 Document #90
+ID: 0ff28810-a88b-4f49-acaf-2216851052ab
+Text: Invoice Number: INV-2024-05
+Month: May 2024
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'invoice_number': 'INV-2024-05', 'month': 'May', 'year': 2024}
+------------------------------------------------------------
+🔹 Document #91
+ID: b2c12d62-f4e7-49f6-a2c9-5f262393215a
+Text: Invoice Number: INV-2024-06
+Month: June 2024
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'type': 'invoice', 'month': 'June', 'invoice_number': 'INV-2024-06', 'year': 2024}
+------------------------------------------------------------
+🔹 Document #92
+ID: 9b064712-c692-4edb-8403-72488b225279
+Text: Invoice Number: INV-2024-07
+Month: July 2024
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'July', 'type': 'invoice', 'invoice_number': 'INV-2024-07', 'year': 2024}
+------------------------------------------------------------
+🔹 Document #93
+ID: fd6fec44-a210-49c7-9bcb-193406b0e48a
+Text: Invoice Number: INV-2024-08
+Month: August 2024
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2024, 'invoice_number': 'INV-2024-08', 'type': 'invoice', 'month': 'August'}
+------------------------------------------------------------
+🔹 Document #94
+ID: d4c77dac-4bf6-45b2-a09b-280aaf4fcb0b
+Text: Invoice Number: INV-2024-09
+Month: September 2024
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'year': 2024, 'month': 'September', 'type': 'invoice', 'invoice_number': 'INV-2024-09'}
+------------------------------------------------------------
+🔹 Document #95
+ID: 5b5d4569-2aff-460a-a6c6-1de215f72382
+Text: Invoice Number: INV-2024-10
+Month: October 2024
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2024-10', 'type': 'invoice', 'year': 2024, 'month': 'October'}
+------------------------------------------------------------
+🔹 Document #96
+ID: e807a00c-0237-412d-9c48-3184b054ab28
+Text: Invoice Number: INV-2024-11
+Month: November 2024
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'invoice_number': 'INV-2024-11', 'type': 'invoice', 'year': 2024, 'month': 'November'}
+------------------------------------------------------------
+🔹 Document #97
+ID: ad7b62c1-9f1e-47ea-8c78-563305f819d1
+Text: Invoice Number: INV-2024-12
+Month: December 2024
+Dog: Snoopy
+Total: $45.00
+Discounted Day Rate: $11.25 (50% discount)
+Days Attended: 4
+Metadata: {'month': 'December', 'type': 'invoice', 'invoice_number': 'INV-2024-12', 'year': 2024}
+------------------------------------------------------------
+🔹 Document #98
+ID: 23e253a0-b004-479c-a7a6-5d9a3389cd3a
+Text: Snoopy attended on 03/01/2017 (Tuesday)
+Metadata: {'month': 1, 'year': 2017, 'type': 'attendance', 'invoice_number': 'INV-2017-01', 'date': '2017-01-03'}
+------------------------------------------------------------
+🔹 Document #99
+ID: b4dc7ab1-6a8f-44a1-bcc7-5c9b7c794e92
+Text: Snoopy attended on 10/01/2017 (Tuesday)
+Metadata: {'year': 2017, 'type': 'attendance', 'month': 1, 'invoice_number': 'INV-2017-01', 'date': '2017-01-10'}
+------------------------------------------------------------
+🔹 Document #100
+ID: c7ff2a0a-88d0-4698-b133-22cb61aef596
+Text: Snoopy attended on 17/01/2017 (Tuesday)
+Metadata: {'month': 1, 'year': 2017, 'type': 'attendance', 'date': '2017-01-17', 'invoice_number': 'INV-2017-01'}
+------------------------------------------------------------
+🔹 Document #101
+ID: 47d24f83-8948-4eba-a74c-6e3c70f8c49a
+Text: Snoopy attended on 24/01/2017 (Tuesday)
+Metadata: {'invoice_number': 'INV-2017-01', 'date': '2017-01-24', 'month': 1, 'type': 'attendance', 'year': 2017}
+------------------------------------------------------------
+🔹 Document #102
+ID: ee33eb3e-5b96-4312-9b6f-fe7692ebdbba
+Text: Snoopy attended on 10/02/2017 (Friday)
+Metadata: {'invoice_number': 'INV-2017-02', 'date': '2017-02-10', 'year': 2017, 'month': 2, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #103
+ID: 69ee8ec7-c470-4649-882c-10fd18fbc1ee
+Text: Snoopy attended on 17/02/2017 (Friday)
+Metadata: {'type': 'attendance', 'year': 2017, 'invoice_number': 'INV-2017-02', 'month': 2, 'date': '2017-02-17'}
+------------------------------------------------------------
+🔹 Document #104
+ID: ece4e35f-b72a-468a-be4c-30028aa906a9
+Text: Snoopy attended on 24/02/2017 (Friday)
+Metadata: {'month': 2, 'type': 'attendance', 'year': 2017, 'date': '2017-02-24', 'invoice_number': 'INV-2017-02'}
+------------------------------------------------------------
+🔹 Document #105
+ID: 4163fd0e-cd40-4a64-856e-8d54d728010c
+Text: Snoopy attended on 28/02/2017 (Tuesday)
+Metadata: {'year': 2017, 'type': 'attendance', 'invoice_number': 'INV-2017-02', 'date': '2017-02-28', 'month': 2}
+------------------------------------------------------------
+🔹 Document #106
+ID: 9e90f623-568a-4667-b2e9-07448a6f40a5
+Text: Snoopy attended on 03/03/2017 (Friday)
+Metadata: {'date': '2017-03-03', 'year': 2017, 'invoice_number': 'INV-2017-03', 'month': 3, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #107
+ID: b1eb6882-457e-463a-99ce-5ec6fb903bec
+Text: Snoopy attended on 10/03/2017 (Friday)
+Metadata: {'date': '2017-03-10', 'type': 'attendance', 'invoice_number': 'INV-2017-03', 'month': 3, 'year': 2017}
+------------------------------------------------------------
+🔹 Document #108
+ID: 90ca23c2-79e3-4fe9-9263-555a45e62e1a
+Text: Snoopy attended on 17/03/2017 (Friday)
+Metadata: {'month': 3, 'year': 2017, 'type': 'attendance', 'date': '2017-03-17', 'invoice_number': 'INV-2017-03'}
+------------------------------------------------------------
+🔹 Document #109
+ID: 56e52eec-348d-4ab3-8942-7dda3e883f00
+Text: Snoopy attended on 28/03/2017 (Tuesday)
+Metadata: {'month': 3, 'type': 'attendance', 'date': '2017-03-28', 'year': 2017, 'invoice_number': 'INV-2017-03'}
+------------------------------------------------------------
+🔹 Document #110
+ID: 06aeb5ac-83b3-4f1b-a74e-6a71fa23c23b
+Text: Snoopy attended on 03/04/2017 (Monday)
+Metadata: {'date': '2017-04-03', 'year': 2017, 'invoice_number': 'INV-2017-04', 'month': 4, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #111
+ID: 2fac5cb6-8abf-4fc8-8bc1-7f0b2464d325
+Text: Snoopy attended on 10/04/2017 (Monday)
+Metadata: {'month': 4, 'type': 'attendance', 'date': '2017-04-10', 'invoice_number': 'INV-2017-04', 'year': 2017}
+------------------------------------------------------------
+🔹 Document #112
+ID: e56c9d99-bb20-48ae-afe0-ec9a89dc14f8
+Text: Snoopy attended on 17/04/2017 (Monday)
+Metadata: {'date': '2017-04-17', 'month': 4, 'invoice_number': 'INV-2017-04', 'year': 2017, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #113
+ID: 0cfa2884-d74a-4aaa-994d-8fb03d120f15
+Text: Snoopy attended on 24/04/2017 (Monday)
+Metadata: {'date': '2017-04-24', 'year': 2017, 'month': 4, 'invoice_number': 'INV-2017-04', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #114
+ID: c9be8db3-34f5-4d04-a4f1-53e5c0583395
+Text: Snoopy attended on 03/05/2017 (Wednesday)
+Metadata: {'date': '2017-05-03', 'invoice_number': 'INV-2017-05', 'year': 2017, 'month': 5, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #115
+ID: b8d0f16e-ca27-402a-b4de-dc2b5275d69a
+Text: Snoopy attended on 10/05/2017 (Wednesday)
+Metadata: {'month': 5, 'type': 'attendance', 'invoice_number': 'INV-2017-05', 'year': 2017, 'date': '2017-05-10'}
+------------------------------------------------------------
+🔹 Document #116
+ID: 9a35e52d-1602-487d-b62b-dbbfdd67de10
+Text: Snoopy attended on 17/05/2017 (Wednesday)
+Metadata: {'month': 5, 'invoice_number': 'INV-2017-05', 'date': '2017-05-17', 'year': 2017, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #117
+ID: cdfa8bc3-109c-470f-8314-77272337451f
+Text: Snoopy attended on 28/05/2017 (Sunday)
+Metadata: {'invoice_number': 'INV-2017-05', 'type': 'attendance', 'month': 5, 'date': '2017-05-28', 'year': 2017}
+------------------------------------------------------------
+🔹 Document #118
+ID: efe2162c-52c7-44a9-b96a-1a24b405409a
+Text: Snoopy attended on 03/06/2017 (Saturday)
+Metadata: {'invoice_number': 'INV-2017-06', 'year': 2017, 'date': '2017-06-03', 'type': 'attendance', 'month': 6}
+------------------------------------------------------------
+🔹 Document #119
+ID: c8b03460-c9eb-4ed2-88eb-4e14308645c3
+Text: Snoopy attended on 17/06/2017 (Saturday)
+Metadata: {'month': 6, 'invoice_number': 'INV-2017-06', 'type': 'attendance', 'year': 2017, 'date': '2017-06-17'}
+------------------------------------------------------------
+🔹 Document #120
+ID: 467f21c3-8055-4a14-b8f7-476e90aa2f81
+Text: Snoopy attended on 24/06/2017 (Saturday)
+Metadata: {'year': 2017, 'type': 'attendance', 'date': '2017-06-24', 'month': 6, 'invoice_number': 'INV-2017-06'}
+------------------------------------------------------------
+🔹 Document #121
+ID: 557db2df-3d45-4732-ac30-ee9bd5a0fae3
+Text: Snoopy attended on 28/06/2017 (Wednesday)
+Metadata: {'type': 'attendance', 'date': '2017-06-28', 'year': 2017, 'invoice_number': 'INV-2017-06', 'month': 6}
+------------------------------------------------------------
+🔹 Document #122
+ID: b05fc10d-5c97-4992-bb9a-aeb8a343f020
+Text: Snoopy attended on 03/07/2017 (Monday)
+Metadata: {'month': 7, 'type': 'attendance', 'year': 2017, 'invoice_number': 'INV-2017-07', 'date': '2017-07-03'}
+------------------------------------------------------------
+🔹 Document #123
+ID: 8d5f4491-13f8-43a8-9659-3cdd3d602f1d
+Text: Snoopy attended on 10/07/2017 (Monday)
+Metadata: {'type': 'attendance', 'date': '2017-07-10', 'year': 2017, 'month': 7, 'invoice_number': 'INV-2017-07'}
+------------------------------------------------------------
+🔹 Document #124
+ID: c271a406-1fc4-4fb9-981c-e9ea7b8dfa27
+Text: Snoopy attended on 17/07/2017 (Monday)
+Metadata: {'year': 2017, 'type': 'attendance', 'date': '2017-07-17', 'invoice_number': 'INV-2017-07', 'month': 7}
+------------------------------------------------------------
+🔹 Document #125
+ID: 5337d78c-9f96-4e85-a1b9-6d8dcf596276
+Text: Snoopy attended on 24/07/2017 (Monday)
+Metadata: {'year': 2017, 'invoice_number': 'INV-2017-07', 'date': '2017-07-24', 'month': 7, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #126
+ID: 1381032c-236b-4399-be7e-27ba33083c47
+Text: Snoopy attended on 03/08/2017 (Thursday)
+Metadata: {'invoice_number': 'INV-2017-08', 'month': 8, 'type': 'attendance', 'date': '2017-08-03', 'year': 2017}
+------------------------------------------------------------
+🔹 Document #127
+ID: 0dec7fd2-afb4-4b70-b94e-833ea15ea6bc
+Text: Snoopy attended on 17/08/2017 (Thursday)
+Metadata: {'date': '2017-08-17', 'month': 8, 'invoice_number': 'INV-2017-08', 'type': 'attendance', 'year': 2017}
+------------------------------------------------------------
+🔹 Document #128
+ID: 554b989d-971f-47ac-93a2-9738db5005f4
+Text: Snoopy attended on 24/08/2017 (Thursday)
+Metadata: {'month': 8, 'year': 2017, 'invoice_number': 'INV-2017-08', 'type': 'attendance', 'date': '2017-08-24'}
+------------------------------------------------------------
+🔹 Document #129
+ID: d39ded2a-29cf-4fd6-94d1-f9bfc402d399
+Text: Snoopy attended on 28/08/2017 (Monday)
+Metadata: {'month': 8, 'date': '2017-08-28', 'year': 2017, 'type': 'attendance', 'invoice_number': 'INV-2017-08'}
+------------------------------------------------------------
+🔹 Document #130
+ID: e9b2dbf3-013a-461f-9ce2-ca7d248b2bdf
+Text: Snoopy attended on 10/09/2017 (Sunday)
+Metadata: {'month': 9, 'date': '2017-09-10', 'invoice_number': 'INV-2017-09', 'year': 2017, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #131
+ID: 9f00ac22-04b8-493d-bd0c-86b31e11d612
+Text: Snoopy attended on 17/09/2017 (Sunday)
+Metadata: {'year': 2017, 'type': 'attendance', 'date': '2017-09-17', 'month': 9, 'invoice_number': 'INV-2017-09'}
+------------------------------------------------------------
+🔹 Document #132
+ID: 9cfe40c3-12cb-4faa-97a3-71237d817320
+Text: Snoopy attended on 24/09/2017 (Sunday)
+Metadata: {'date': '2017-09-24', 'invoice_number': 'INV-2017-09', 'month': 9, 'year': 2017, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #133
+ID: d7e493b4-6d3c-46f1-b3d2-19cf30976548
+Text: Snoopy attended on 28/09/2017 (Thursday)
+Metadata: {'invoice_number': 'INV-2017-09', 'type': 'attendance', 'date': '2017-09-28', 'year': 2017, 'month': 9}
+------------------------------------------------------------
+🔹 Document #134
+ID: 6beb0d3e-afe4-4ee6-9cf5-2b4b6ec57227
+Text: Snoopy attended on 03/10/2017 (Tuesday)
+Metadata: {'type': 'attendance', 'year': 2017, 'invoice_number': 'INV-2017-10', 'date': '2017-10-03', 'month': 10}
+------------------------------------------------------------
+🔹 Document #135
+ID: 6271ee51-8c92-489b-a4ff-27cc36d664fd
+Text: Snoopy attended on 10/10/2017 (Tuesday)
+Metadata: {'invoice_number': 'INV-2017-10', 'type': 'attendance', 'year': 2017, 'date': '2017-10-10', 'month': 10}
+------------------------------------------------------------
+🔹 Document #136
+ID: 2dde6477-7d74-4970-8f7f-3b716799fee3
+Text: Snoopy attended on 17/10/2017 (Tuesday)
+Metadata: {'month': 10, 'year': 2017, 'type': 'attendance', 'date': '2017-10-17', 'invoice_number': 'INV-2017-10'}
+------------------------------------------------------------
+🔹 Document #137
+ID: f951a1da-aa71-499d-906c-37ea5a5965bc
+Text: Snoopy attended on 28/10/2017 (Saturday)
+Metadata: {'month': 10, 'year': 2017, 'invoice_number': 'INV-2017-10', 'type': 'attendance', 'date': '2017-10-28'}
+------------------------------------------------------------
+🔹 Document #138
+ID: b7288fbc-6787-413b-8329-12a1dcd85ce8
+Text: Snoopy attended on 03/11/2017 (Friday)
+Metadata: {'invoice_number': 'INV-2017-11', 'type': 'attendance', 'year': 2017, 'date': '2017-11-03', 'month': 11}
+------------------------------------------------------------
+🔹 Document #139
+ID: 857102a8-b963-4d1e-8e10-c3d45cf289c4
+Text: Snoopy attended on 10/11/2017 (Friday)
+Metadata: {'month': 11, 'invoice_number': 'INV-2017-11', 'year': 2017, 'type': 'attendance', 'date': '2017-11-10'}
+------------------------------------------------------------
+🔹 Document #140
+ID: 5c5aaf35-75a9-4c76-ac81-6d561af5670c
+Text: Snoopy attended on 17/11/2017 (Friday)
+Metadata: {'month': 11, 'date': '2017-11-17', 'type': 'attendance', 'invoice_number': 'INV-2017-11', 'year': 2017}
+------------------------------------------------------------
+🔹 Document #141
+ID: 0b644178-27d4-49c0-a465-06b5a233d4ff
+Text: Snoopy attended on 24/11/2017 (Friday)
+Metadata: {'date': '2017-11-24', 'month': 11, 'invoice_number': 'INV-2017-11', 'year': 2017, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #142
+ID: 7849d613-6ecf-4bca-ac0b-034628a2b86a
+Text: Snoopy attended on 03/12/2017 (Sunday)
+Metadata: {'year': 2017, 'invoice_number': 'INV-2017-12', 'type': 'attendance', 'date': '2017-12-03', 'month': 12}
+------------------------------------------------------------
+🔹 Document #143
+ID: c8fb8f02-d459-4aea-83a0-9f43dc9c2cbe
+Text: Snoopy attended on 10/12/2017 (Sunday)
+Metadata: {'type': 'attendance', 'year': 2017, 'invoice_number': 'INV-2017-12', 'month': 12, 'date': '2017-12-10'}
+------------------------------------------------------------
+🔹 Document #144
+ID: de1e07c1-d004-4432-9be8-19d6eb65a49b
+Text: Snoopy attended on 17/12/2017 (Sunday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2017-12', 'month': 12, 'year': 2017, 'date': '2017-12-17'}
+------------------------------------------------------------
+🔹 Document #145
+ID: 3fc41acb-4623-4bc7-86b2-26461d92afdb
+Text: Snoopy attended on 24/12/2017 (Sunday)
+Metadata: {'invoice_number': 'INV-2017-12', 'date': '2017-12-24', 'month': 12, 'type': 'attendance', 'year': 2017}
+------------------------------------------------------------
+🔹 Document #146
+ID: 5240358b-16f8-496f-9647-134a9259ce57
+Text: Snoopy attended on 10/01/2018 (Wednesday)
+Metadata: {'month': 1, 'invoice_number': 'INV-2018-01', 'date': '2018-01-10', 'year': 2018, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #147
+ID: caf9272b-b284-44c2-bdea-fdad6306ad71
+Text: Snoopy attended on 17/01/2018 (Wednesday)
+Metadata: {'month': 1, 'type': 'attendance', 'date': '2018-01-17', 'year': 2018, 'invoice_number': 'INV-2018-01'}
+------------------------------------------------------------
+🔹 Document #148
+ID: ce39773c-2081-47af-8949-7745f937c8e9
+Text: Snoopy attended on 24/01/2018 (Wednesday)
+Metadata: {'invoice_number': 'INV-2018-01', 'year': 2018, 'date': '2018-01-24', 'type': 'attendance', 'month': 1}
+------------------------------------------------------------
+🔹 Document #149
+ID: b98f35ec-f30f-4bda-8768-1f76249176dc
+Text: Snoopy attended on 28/01/2018 (Sunday)
+Metadata: {'date': '2018-01-28', 'month': 1, 'year': 2018, 'invoice_number': 'INV-2018-01', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #150
+ID: 1bb21b81-6881-4063-bd27-483823dff291
+Text: Snoopy attended on 03/02/2018 (Saturday)
+Metadata: {'year': 2018, 'invoice_number': 'INV-2018-02', 'type': 'attendance', 'date': '2018-02-03', 'month': 2}
+------------------------------------------------------------
+🔹 Document #151
+ID: b87639df-49df-4be5-81b5-42d34258fd5f
+Text: Snoopy attended on 10/02/2018 (Saturday)
+Metadata: {'invoice_number': 'INV-2018-02', 'date': '2018-02-10', 'type': 'attendance', 'year': 2018, 'month': 2}
+------------------------------------------------------------
+🔹 Document #152
+ID: 4fb322f4-3f07-4668-8e13-a9086ab01721
+Text: Snoopy attended on 17/02/2018 (Saturday)
+Metadata: {'date': '2018-02-17', 'invoice_number': 'INV-2018-02', 'type': 'attendance', 'year': 2018, 'month': 2}
+------------------------------------------------------------
+🔹 Document #153
+ID: 7aad9d56-2c88-4676-9511-c1a856feb7c2
+Text: Snoopy attended on 24/02/2018 (Saturday)
+Metadata: {'type': 'attendance', 'year': 2018, 'date': '2018-02-24', 'invoice_number': 'INV-2018-02', 'month': 2}
+------------------------------------------------------------
+🔹 Document #154
+ID: 39658fac-9f5b-43ad-9e2e-c4fa80cb6fe3
+Text: Snoopy attended on 10/03/2018 (Saturday)
+Metadata: {'invoice_number': 'INV-2018-03', 'month': 3, 'type': 'attendance', 'year': 2018, 'date': '2018-03-10'}
+------------------------------------------------------------
+🔹 Document #155
+ID: a7393a04-e500-40fa-ae14-160131d4906a
+Text: Snoopy attended on 17/03/2018 (Saturday)
+Metadata: {'type': 'attendance', 'month': 3, 'date': '2018-03-17', 'invoice_number': 'INV-2018-03', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #156
+ID: b28ad49e-8ea3-48d3-85c3-e42c2bd5ce63
+Text: Snoopy attended on 24/03/2018 (Saturday)
+Metadata: {'date': '2018-03-24', 'invoice_number': 'INV-2018-03', 'month': 3, 'year': 2018, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #157
+ID: c8738617-bc2b-4626-b493-d7312bcbc811
+Text: Snoopy attended on 28/03/2018 (Wednesday)
+Metadata: {'year': 2018, 'date': '2018-03-28', 'invoice_number': 'INV-2018-03', 'month': 3, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #158
+ID: 970758d9-f883-451f-bf7a-fcbd18b73494
+Text: Snoopy attended on 03/04/2018 (Tuesday)
+Metadata: {'type': 'attendance', 'date': '2018-04-03', 'year': 2018, 'month': 4, 'invoice_number': 'INV-2018-04'}
+------------------------------------------------------------
+🔹 Document #159
+ID: 8db34e42-346e-4d39-bd8a-e33595ed9a82
+Text: Snoopy attended on 10/04/2018 (Tuesday)
+Metadata: {'invoice_number': 'INV-2018-04', 'year': 2018, 'date': '2018-04-10', 'type': 'attendance', 'month': 4}
+------------------------------------------------------------
+🔹 Document #160
+ID: 75d32e9c-a659-4aca-a8af-85b818685641
+Text: Snoopy attended on 17/04/2018 (Tuesday)
+Metadata: {'year': 2018, 'month': 4, 'invoice_number': 'INV-2018-04', 'date': '2018-04-17', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #161
+ID: 56fc6afa-908a-4549-85fd-8b4c97406cd6
+Text: Snoopy attended on 28/04/2018 (Saturday)
+Metadata: {'date': '2018-04-28', 'year': 2018, 'type': 'attendance', 'invoice_number': 'INV-2018-04', 'month': 4}
+------------------------------------------------------------
+🔹 Document #162
+ID: 2111c111-8da0-430a-923c-531785398043
+Text: Snoopy attended on 10/05/2018 (Thursday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2018-05', 'month': 5, 'date': '2018-05-10', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #163
+ID: 59b70bad-ab09-4b0f-868d-d70863d2f152
+Text: Snoopy attended on 17/05/2018 (Thursday)
+Metadata: {'month': 5, 'date': '2018-05-17', 'year': 2018, 'type': 'attendance', 'invoice_number': 'INV-2018-05'}
+------------------------------------------------------------
+🔹 Document #164
+ID: e0e31e25-5d01-45be-abf0-11cb52a99aae
+Text: Snoopy attended on 24/05/2018 (Thursday)
+Metadata: {'date': '2018-05-24', 'year': 2018, 'invoice_number': 'INV-2018-05', 'type': 'attendance', 'month': 5}
+------------------------------------------------------------
+🔹 Document #165
+ID: 5206734e-0dd6-4087-b2c6-42ff7867f46f
+Text: Snoopy attended on 28/05/2018 (Monday)
+Metadata: {'year': 2018, 'type': 'attendance', 'date': '2018-05-28', 'invoice_number': 'INV-2018-05', 'month': 5}
+------------------------------------------------------------
+🔹 Document #166
+ID: f24f5698-1e1b-4c9b-ad09-50776400432c
+Text: Snoopy attended on 03/06/2018 (Sunday)
+Metadata: {'invoice_number': 'INV-2018-06', 'month': 6, 'type': 'attendance', 'year': 2018, 'date': '2018-06-03'}
+------------------------------------------------------------
+🔹 Document #167
+ID: 4292447b-8d9e-4eb8-89bb-311e94b25df7
+Text: Snoopy attended on 17/06/2018 (Sunday)
+Metadata: {'type': 'attendance', 'year': 2018, 'date': '2018-06-17', 'month': 6, 'invoice_number': 'INV-2018-06'}
+------------------------------------------------------------
+🔹 Document #168
+ID: 5b66c607-edef-434d-b44b-75f4a5031954
+Text: Snoopy attended on 24/06/2018 (Sunday)
+Metadata: {'year': 2018, 'type': 'attendance', 'date': '2018-06-24', 'month': 6, 'invoice_number': 'INV-2018-06'}
+------------------------------------------------------------
+🔹 Document #169
+ID: d613db4f-37e5-4fb8-b3e9-9e0721146033
+Text: Snoopy attended on 28/06/2018 (Thursday)
+Metadata: {'type': 'attendance', 'date': '2018-06-28', 'invoice_number': 'INV-2018-06', 'year': 2018, 'month': 6}
+------------------------------------------------------------
+🔹 Document #170
+ID: 6c7b3130-cd6e-4239-82e7-ea2fa931b1cb
+Text: Snoopy attended on 10/07/2018 (Tuesday)
+Metadata: {'date': '2018-07-10', 'year': 2018, 'month': 7, 'type': 'attendance', 'invoice_number': 'INV-2018-07'}
+------------------------------------------------------------
+🔹 Document #171
+ID: a1cb6c9d-60f3-40ef-b2d7-18f15fb0daed
+Text: Snoopy attended on 17/07/2018 (Tuesday)
+Metadata: {'date': '2018-07-17', 'invoice_number': 'INV-2018-07', 'type': 'attendance', 'year': 2018, 'month': 7}
+------------------------------------------------------------
+🔹 Document #172
+ID: 99d45286-71d3-4d44-a064-93a9845b0cd7
+Text: Snoopy attended on 24/07/2018 (Tuesday)
+Metadata: {'month': 7, 'year': 2018, 'type': 'attendance', 'invoice_number': 'INV-2018-07', 'date': '2018-07-24'}
+------------------------------------------------------------
+🔹 Document #173
+ID: 151f2c79-6fe9-4a03-a8e0-0843c32393d0
+Text: Snoopy attended on 28/07/2018 (Saturday)
+Metadata: {'month': 7, 'invoice_number': 'INV-2018-07', 'type': 'attendance', 'date': '2018-07-28', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #174
+ID: 12b692d1-2662-4a74-8d0d-8c076828fb89
+Text: Snoopy attended on 03/08/2018 (Friday)
+Metadata: {'date': '2018-08-03', 'month': 8, 'invoice_number': 'INV-2018-08', 'type': 'attendance', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #175
+ID: e89e9fbb-6379-46a5-8da3-ab03ccfc552f
+Text: Snoopy attended on 17/08/2018 (Friday)
+Metadata: {'invoice_number': 'INV-2018-08', 'type': 'attendance', 'date': '2018-08-17', 'month': 8, 'year': 2018}
+------------------------------------------------------------
+🔹 Document #176
+ID: 404d3fb0-47dc-4100-a3ed-b61577a1b0a0
+Text: Snoopy attended on 24/08/2018 (Friday)
+Metadata: {'invoice_number': 'INV-2018-08', 'month': 8, 'date': '2018-08-24', 'type': 'attendance', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #177
+ID: 73319a2b-78c1-4f2f-87ae-b6728790a886
+Text: Snoopy attended on 28/08/2018 (Tuesday)
+Metadata: {'type': 'attendance', 'date': '2018-08-28', 'invoice_number': 'INV-2018-08', 'year': 2018, 'month': 8}
+------------------------------------------------------------
+🔹 Document #178
+ID: 3d270972-0c05-4d84-a429-cba1b29d4e79
+Text: Snoopy attended on 10/09/2018 (Monday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2018-09', 'year': 2018, 'month': 9, 'date': '2018-09-10'}
+------------------------------------------------------------
+🔹 Document #179
+ID: 842c9229-e3d6-453a-80b7-162742f816c4
+Text: Snoopy attended on 17/09/2018 (Monday)
+Metadata: {'invoice_number': 'INV-2018-09', 'year': 2018, 'month': 9, 'type': 'attendance', 'date': '2018-09-17'}
+------------------------------------------------------------
+🔹 Document #180
+ID: b13eac0b-38d6-4763-b2e7-3d0e266005e5
+Text: Snoopy attended on 24/09/2018 (Monday)
+Metadata: {'type': 'attendance', 'date': '2018-09-24', 'month': 9, 'year': 2018, 'invoice_number': 'INV-2018-09'}
+------------------------------------------------------------
+🔹 Document #181
+ID: 88d29aea-6621-4ecf-bed6-e6bf975f16a8
+Text: Snoopy attended on 28/09/2018 (Friday)
+Metadata: {'date': '2018-09-28', 'invoice_number': 'INV-2018-09', 'month': 9, 'type': 'attendance', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #182
+ID: 7f555ae8-3f97-46ef-bd6e-cd72f8341492
+Text: Snoopy attended on 03/10/2018 (Wednesday)
+Metadata: {'type': 'attendance', 'month': 10, 'invoice_number': 'INV-2018-10', 'year': 2018, 'date': '2018-10-03'}
+------------------------------------------------------------
+🔹 Document #183
+ID: 66a5d01c-95b8-4bfe-af07-b1437cbf949d
+Text: Snoopy attended on 17/10/2018 (Wednesday)
+Metadata: {'invoice_number': 'INV-2018-10', 'date': '2018-10-17', 'month': 10, 'year': 2018, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #184
+ID: 63132508-56db-4f03-8919-215912642f56
+Text: Snoopy attended on 24/10/2018 (Wednesday)
+Metadata: {'month': 10, 'type': 'attendance', 'date': '2018-10-24', 'invoice_number': 'INV-2018-10', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #185
+ID: 88cf13d4-126e-442e-84de-c499f2f410c9
+Text: Snoopy attended on 28/10/2018 (Sunday)
+Metadata: {'month': 10, 'type': 'attendance', 'date': '2018-10-28', 'invoice_number': 'INV-2018-10', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #186
+ID: c2a00719-321b-410b-939e-69adaf529f93
+Text: Snoopy attended on 10/11/2018 (Saturday)
+Metadata: {'type': 'attendance', 'month': 11, 'date': '2018-11-10', 'year': 2018, 'invoice_number': 'INV-2018-11'}
+------------------------------------------------------------
+🔹 Document #187
+ID: 1394a4eb-0b9f-4d7e-8f94-48524709b2c9
+Text: Snoopy attended on 17/11/2018 (Saturday)
+Metadata: {'year': 2018, 'month': 11, 'date': '2018-11-17', 'type': 'attendance', 'invoice_number': 'INV-2018-11'}
+------------------------------------------------------------
+🔹 Document #188
+ID: b0d13be9-2822-476c-b53e-e632e66a57cd
+Text: Snoopy attended on 24/11/2018 (Saturday)
+Metadata: {'invoice_number': 'INV-2018-11', 'type': 'attendance', 'year': 2018, 'date': '2018-11-24', 'month': 11}
+------------------------------------------------------------
+🔹 Document #189
+ID: afe150e0-1b2e-48ef-85dc-c61705aeff4b
+Text: Snoopy attended on 28/11/2018 (Wednesday)
+Metadata: {'date': '2018-11-28', 'type': 'attendance', 'year': 2018, 'invoice_number': 'INV-2018-11', 'month': 11}
+------------------------------------------------------------
+🔹 Document #190
+ID: 9b4f37d4-7cbf-40ea-9909-5eefd4ea40ba
+Text: Snoopy attended on 10/12/2018 (Monday)
+Metadata: {'invoice_number': 'INV-2018-12', 'date': '2018-12-10', 'month': 12, 'type': 'attendance', 'year': 2018}
+------------------------------------------------------------
+🔹 Document #191
+ID: 34b6a0a7-05f3-421a-a8e1-825b2843b6e6
+Text: Snoopy attended on 17/12/2018 (Monday)
+Metadata: {'date': '2018-12-17', 'type': 'attendance', 'year': 2018, 'invoice_number': 'INV-2018-12', 'month': 12}
+------------------------------------------------------------
+🔹 Document #192
+ID: 33f48e42-2414-4bf7-80d1-41d04ea78670
+Text: Snoopy attended on 24/12/2018 (Monday)
+Metadata: {'month': 12, 'type': 'attendance', 'invoice_number': 'INV-2018-12', 'year': 2018, 'date': '2018-12-24'}
+------------------------------------------------------------
+🔹 Document #193
+ID: 510d3303-cc79-4d28-9dcc-20a6c90549b4
+Text: Snoopy attended on 28/12/2018 (Friday)
+Metadata: {'year': 2018, 'month': 12, 'date': '2018-12-28', 'type': 'attendance', 'invoice_number': 'INV-2018-12'}
+------------------------------------------------------------
+🔹 Document #194
+ID: a8752c4e-0943-4b53-999d-7bca1c086e39
+Text: Snoopy attended on 10/01/2019 (Thursday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2019-01', 'date': '2019-01-10', 'month': 1, 'year': 2019}
+------------------------------------------------------------
+🔹 Document #195
+ID: 002666da-c6cc-4104-bb7a-d0d7040d2444
+Text: Snoopy attended on 17/01/2019 (Thursday)
+Metadata: {'invoice_number': 'INV-2019-01', 'month': 1, 'type': 'attendance', 'year': 2019, 'date': '2019-01-17'}
+------------------------------------------------------------
+🔹 Document #196
+ID: 4b06e3ef-11e5-4471-bcb3-f6f0e0abdfa8
+Text: Snoopy attended on 24/01/2019 (Thursday)
+Metadata: {'type': 'attendance', 'year': 2019, 'date': '2019-01-24', 'month': 1, 'invoice_number': 'INV-2019-01'}
+------------------------------------------------------------
+🔹 Document #197
+ID: a0780abe-6e78-41c4-af45-3df46e9ab3aa
+Text: Snoopy attended on 28/01/2019 (Monday)
+Metadata: {'month': 1, 'invoice_number': 'INV-2019-01', 'type': 'attendance', 'year': 2019, 'date': '2019-01-28'}
+------------------------------------------------------------
+🔹 Document #198
+ID: 6c4c2707-daa2-4285-bb52-3b1b9fe56b01
+Text: Snoopy attended on 10/02/2019 (Sunday)
+Metadata: {'date': '2019-02-10', 'invoice_number': 'INV-2019-02', 'type': 'attendance', 'year': 2019, 'month': 2}
+------------------------------------------------------------
+🔹 Document #199
+ID: 05cd20fe-42b0-41e2-80a7-0e1607876c82
+Text: Snoopy attended on 17/02/2019 (Sunday)
+Metadata: {'date': '2019-02-17', 'invoice_number': 'INV-2019-02', 'year': 2019, 'month': 2, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #200
+ID: b0706445-9f79-46f6-b54e-cc21d9e74ff7
+Text: Snoopy attended on 24/02/2019 (Sunday)
+Metadata: {'invoice_number': 'INV-2019-02', 'year': 2019, 'date': '2019-02-24', 'month': 2, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #201
+ID: c7b08c4b-788f-4518-9958-dc3af1ab20d3
+Text: Snoopy attended on 28/02/2019 (Thursday)
+Metadata: {'year': 2019, 'type': 'attendance', 'invoice_number': 'INV-2019-02', 'month': 2, 'date': '2019-02-28'}
+------------------------------------------------------------
+🔹 Document #202
+ID: 179ae30a-c30c-4769-a1b4-38ad57e6742e
+Text: Snoopy attended on 03/03/2019 (Sunday)
+Metadata: {'date': '2019-03-03', 'month': 3, 'year': 2019, 'invoice_number': 'INV-2019-03', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #203
+ID: a8daf43c-6b12-4b64-8bb3-79aa43af6246
+Text: Snoopy attended on 17/03/2019 (Sunday)
+Metadata: {'year': 2019, 'month': 3, 'type': 'attendance', 'invoice_number': 'INV-2019-03', 'date': '2019-03-17'}
+------------------------------------------------------------
+🔹 Document #204
+ID: 07e0a5f8-4207-4b85-9790-5b983cd1a1cf
+Text: Snoopy attended on 24/03/2019 (Sunday)
+Metadata: {'type': 'attendance', 'month': 3, 'date': '2019-03-24', 'year': 2019, 'invoice_number': 'INV-2019-03'}
+------------------------------------------------------------
+🔹 Document #205
+ID: 98f7bf91-46be-41bd-b654-c4aeba569781
+Text: Snoopy attended on 28/03/2019 (Thursday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2019-03', 'date': '2019-03-28', 'year': 2019, 'month': 3}
+------------------------------------------------------------
+🔹 Document #206
+ID: 4546f84b-ddad-4936-b09f-c2762cb5be01
+Text: Snoopy attended on 03/04/2019 (Wednesday)
+Metadata: {'date': '2019-04-03', 'month': 4, 'invoice_number': 'INV-2019-04', 'type': 'attendance', 'year': 2019}
+------------------------------------------------------------
+🔹 Document #207
+ID: 5f4d5e95-161e-40dd-b847-b9c865c68b59
+Text: Snoopy attended on 10/04/2019 (Wednesday)
+Metadata: {'invoice_number': 'INV-2019-04', 'year': 2019, 'month': 4, 'type': 'attendance', 'date': '2019-04-10'}
+------------------------------------------------------------
+🔹 Document #208
+ID: db951cb5-cf7a-4d93-88b6-862cf154ce93
+Text: Snoopy attended on 17/04/2019 (Wednesday)
+Metadata: {'type': 'attendance', 'year': 2019, 'invoice_number': 'INV-2019-04', 'date': '2019-04-17', 'month': 4}
+------------------------------------------------------------
+🔹 Document #209
+ID: 341d8ae6-65ef-49ac-a6b2-e2caba0fe357
+Text: Snoopy attended on 24/04/2019 (Wednesday)
+Metadata: {'year': 2019, 'invoice_number': 'INV-2019-04', 'date': '2019-04-24', 'month': 4, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #210
+ID: 53df7f29-d6c4-4dbc-a372-169b88bdfabb
+Text: Snoopy attended on 03/05/2019 (Friday)
+Metadata: {'month': 5, 'type': 'attendance', 'date': '2019-05-03', 'year': 2019, 'invoice_number': 'INV-2019-05'}
+------------------------------------------------------------
+🔹 Document #211
+ID: 7a6545fd-188e-4d96-8099-096297077fea
+Text: Snoopy attended on 17/05/2019 (Friday)
+Metadata: {'month': 5, 'date': '2019-05-17', 'type': 'attendance', 'year': 2019, 'invoice_number': 'INV-2019-05'}
+------------------------------------------------------------
+🔹 Document #212
+ID: 64abe14d-06a6-417e-9da6-3323f957330c
+Text: Snoopy attended on 24/05/2019 (Friday)
+Metadata: {'year': 2019, 'date': '2019-05-24', 'type': 'attendance', 'month': 5, 'invoice_number': 'INV-2019-05'}
+------------------------------------------------------------
+🔹 Document #213
+ID: b952d0c7-7080-489c-bf60-194d45e95953
+Text: Snoopy attended on 28/05/2019 (Tuesday)
+Metadata: {'month': 5, 'type': 'attendance', 'year': 2019, 'date': '2019-05-28', 'invoice_number': 'INV-2019-05'}
+------------------------------------------------------------
+🔹 Document #214
+ID: 5e794f71-919c-4719-ba97-dc1498678dbb
+Text: Snoopy attended on 03/06/2019 (Monday)
+Metadata: {'invoice_number': 'INV-2019-06', 'year': 2019, 'month': 6, 'date': '2019-06-03', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #215
+ID: 90ee71f8-48db-49e6-97c6-f7cf3c938882
+Text: Snoopy attended on 17/06/2019 (Monday)
+Metadata: {'invoice_number': 'INV-2019-06', 'type': 'attendance', 'month': 6, 'year': 2019, 'date': '2019-06-17'}
+------------------------------------------------------------
+🔹 Document #216
+ID: 4aac5cf9-0669-4c2d-964f-99d4f3ab3e94
+Text: Snoopy attended on 24/06/2019 (Monday)
+Metadata: {'invoice_number': 'INV-2019-06', 'year': 2019, 'date': '2019-06-24', 'type': 'attendance', 'month': 6}
+------------------------------------------------------------
+🔹 Document #217
+ID: b7a495fa-03cf-4a10-8f83-701db5924919
+Text: Snoopy attended on 28/06/2019 (Friday)
+Metadata: {'month': 6, 'year': 2019, 'type': 'attendance', 'invoice_number': 'INV-2019-06', 'date': '2019-06-28'}
+------------------------------------------------------------
+🔹 Document #218
+ID: f901538f-8ecc-40c0-9924-f4e0dd034946
+Text: Snoopy attended on 03/07/2019 (Wednesday)
+Metadata: {'month': 7, 'type': 'attendance', 'date': '2019-07-03', 'invoice_number': 'INV-2019-07', 'year': 2019}
+------------------------------------------------------------
+🔹 Document #219
+ID: 21c4a417-0793-4848-b7f3-8c48790af330
+Text: Snoopy attended on 10/07/2019 (Wednesday)
+Metadata: {'invoice_number': 'INV-2019-07', 'type': 'attendance', 'year': 2019, 'date': '2019-07-10', 'month': 7}
+------------------------------------------------------------
+🔹 Document #220
+ID: e0b1d2bc-429d-49d9-b92e-c23d22e855c2
+Text: Snoopy attended on 24/07/2019 (Wednesday)
+Metadata: {'invoice_number': 'INV-2019-07', 'date': '2019-07-24', 'type': 'attendance', 'month': 7, 'year': 2019}
+------------------------------------------------------------
+🔹 Document #221
+ID: c074574e-fd61-4f17-8724-b09ee9edd1e9
+Text: Snoopy attended on 28/07/2019 (Sunday)
+Metadata: {'invoice_number': 'INV-2019-07', 'month': 7, 'year': 2019, 'date': '2019-07-28', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #222
+ID: f128fd18-2d51-4fbf-a9a4-255308a68232
+Text: Snoopy attended on 03/08/2019 (Saturday)
+Metadata: {'month': 8, 'type': 'attendance', 'year': 2019, 'date': '2019-08-03', 'invoice_number': 'INV-2019-08'}
+------------------------------------------------------------
+🔹 Document #223
+ID: 37c894a0-6b5f-4351-b888-5922b1196acf
+Text: Snoopy attended on 10/08/2019 (Saturday)
+Metadata: {'invoice_number': 'INV-2019-08', 'year': 2019, 'type': 'attendance', 'date': '2019-08-10', 'month': 8}
+------------------------------------------------------------
+🔹 Document #224
+ID: 6c4962eb-daa8-4d70-86b9-2e0db1560a3e
+Text: Snoopy attended on 24/08/2019 (Saturday)
+Metadata: {'invoice_number': 'INV-2019-08', 'date': '2019-08-24', 'month': 8, 'type': 'attendance', 'year': 2019}
+------------------------------------------------------------
+🔹 Document #225
+ID: caf65b49-4b71-4020-9a9b-e53b79ced03a
+Text: Snoopy attended on 28/08/2019 (Wednesday)
+Metadata: {'year': 2019, 'date': '2019-08-28', 'month': 8, 'type': 'attendance', 'invoice_number': 'INV-2019-08'}
+------------------------------------------------------------
+🔹 Document #226
+ID: f1353dcf-7668-4ef0-83d1-6e90d794f1dd
+Text: Snoopy attended on 03/09/2019 (Tuesday)
+Metadata: {'type': 'attendance', 'date': '2019-09-03', 'month': 9, 'invoice_number': 'INV-2019-09', 'year': 2019}
+------------------------------------------------------------
+🔹 Document #227
+ID: 44d171c7-9cf2-426d-b1ae-f7acd9a7c30a
+Text: Snoopy attended on 10/09/2019 (Tuesday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2019-09', 'year': 2019, 'date': '2019-09-10', 'month': 9}
+------------------------------------------------------------
+🔹 Document #228
+ID: 075dea9a-e097-4b08-b474-6527c43cc2da
+Text: Snoopy attended on 24/09/2019 (Tuesday)
+Metadata: {'invoice_number': 'INV-2019-09', 'type': 'attendance', 'year': 2019, 'date': '2019-09-24', 'month': 9}
+------------------------------------------------------------
+🔹 Document #229
+ID: ccb0ed20-6e47-4263-899c-3e320f167bdc
+Text: Snoopy attended on 28/09/2019 (Saturday)
+Metadata: {'month': 9, 'year': 2019, 'invoice_number': 'INV-2019-09', 'date': '2019-09-28', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #230
+ID: efe4d469-ad1b-47cd-854e-b43797ef9480
+Text: Snoopy attended on 03/10/2019 (Thursday)
+Metadata: {'date': '2019-10-03', 'invoice_number': 'INV-2019-10', 'type': 'attendance', 'year': 2019, 'month': 10}
+------------------------------------------------------------
+🔹 Document #231
+ID: f20b46bb-680d-4233-8fbb-96c4ae571374
+Text: Snoopy attended on 10/10/2019 (Thursday)
+Metadata: {'date': '2019-10-10', 'type': 'attendance', 'invoice_number': 'INV-2019-10', 'month': 10, 'year': 2019}
+------------------------------------------------------------
+🔹 Document #232
+ID: 8260652e-9949-4e49-bbd1-4411e51dbd55
+Text: Snoopy attended on 24/10/2019 (Thursday)
+Metadata: {'type': 'attendance', 'month': 10, 'invoice_number': 'INV-2019-10', 'year': 2019, 'date': '2019-10-24'}
+------------------------------------------------------------
+🔹 Document #233
+ID: 7250bab3-5220-4444-8ddc-2a73c76efaff
+Text: Snoopy attended on 28/10/2019 (Monday)
+Metadata: {'type': 'attendance', 'year': 2019, 'date': '2019-10-28', 'month': 10, 'invoice_number': 'INV-2019-10'}
+------------------------------------------------------------
+🔹 Document #234
+ID: abdd3431-f9ff-4e73-b4dd-75fabe3aa8f5
+Text: Snoopy attended on 03/11/2019 (Sunday)
+Metadata: {'year': 2019, 'date': '2019-11-03', 'type': 'attendance', 'invoice_number': 'INV-2019-11', 'month': 11}
+------------------------------------------------------------
+🔹 Document #235
+ID: 04d85591-44ff-4cb6-bb19-81b446065c7e
+Text: Snoopy attended on 10/11/2019 (Sunday)
+Metadata: {'date': '2019-11-10', 'month': 11, 'type': 'attendance', 'year': 2019, 'invoice_number': 'INV-2019-11'}
+------------------------------------------------------------
+🔹 Document #236
+ID: e1c10681-2819-4ef6-8a45-eed391369584
+Text: Snoopy attended on 24/11/2019 (Sunday)
+Metadata: {'date': '2019-11-24', 'invoice_number': 'INV-2019-11', 'type': 'attendance', 'month': 11, 'year': 2019}
+------------------------------------------------------------
+🔹 Document #237
+ID: 0e7070d9-874a-4181-b3aa-d26a8d58f18f
+Text: Snoopy attended on 28/11/2019 (Thursday)
+Metadata: {'month': 11, 'type': 'attendance', 'year': 2019, 'invoice_number': 'INV-2019-11', 'date': '2019-11-28'}
+------------------------------------------------------------
+🔹 Document #238
+ID: 710ec5e5-c42c-4754-bf3a-f392f912aa93
+Text: Snoopy attended on 10/12/2019 (Tuesday)
+Metadata: {'date': '2019-12-10', 'month': 12, 'type': 'attendance', 'invoice_number': 'INV-2019-12', 'year': 2019}
+------------------------------------------------------------
+🔹 Document #239
+ID: 0a240d28-68a4-4d3b-b58c-2f2864708859
+Text: Snoopy attended on 17/12/2019 (Tuesday)
+Metadata: {'type': 'attendance', 'date': '2019-12-17', 'year': 2019, 'invoice_number': 'INV-2019-12', 'month': 12}
+------------------------------------------------------------
+🔹 Document #240
+ID: 5d0f4bc9-e18c-4697-97dd-1e985219a08a
+Text: Snoopy attended on 24/12/2019 (Tuesday)
+Metadata: {'month': 12, 'invoice_number': 'INV-2019-12', 'year': 2019, 'type': 'attendance', 'date': '2019-12-24'}
+------------------------------------------------------------
+🔹 Document #241
+ID: 9454b5bb-91b2-499e-869c-f96c7b4ce52f
+Text: Snoopy attended on 28/12/2019 (Saturday)
+Metadata: {'invoice_number': 'INV-2019-12', 'year': 2019, 'type': 'attendance', 'date': '2019-12-28', 'month': 12}
+------------------------------------------------------------
+🔹 Document #242
+ID: 1da6c7e9-cb7c-499f-a8c7-f54f7fed4e1e
+Text: Snoopy attended on 03/01/2020 (Friday)
+Metadata: {'month': 1, 'invoice_number': 'INV-2020-01', 'type': 'attendance', 'date': '2020-01-03', 'year': 2020}
+------------------------------------------------------------
+🔹 Document #243
+ID: 450aae96-aadc-42a4-b96c-bbeb312365cd
+Text: Snoopy attended on 10/01/2020 (Friday)
+Metadata: {'month': 1, 'year': 2020, 'invoice_number': 'INV-2020-01', 'type': 'attendance', 'date': '2020-01-10'}
+------------------------------------------------------------
+🔹 Document #244
+ID: b9d9c546-5a4d-402c-b4e0-a55317d396ec
+Text: Snoopy attended on 24/01/2020 (Friday)
+Metadata: {'year': 2020, 'month': 1, 'date': '2020-01-24', 'type': 'attendance', 'invoice_number': 'INV-2020-01'}
+------------------------------------------------------------
+🔹 Document #245
+ID: 4eff8ef9-fc74-41f6-b633-85f1cc981590
+Text: Snoopy attended on 28/01/2020 (Tuesday)
+Metadata: {'month': 1, 'year': 2020, 'type': 'attendance', 'date': '2020-01-28', 'invoice_number': 'INV-2020-01'}
+------------------------------------------------------------
+🔹 Document #246
+ID: 98816694-0126-4cc3-b876-5ada4b731697
+Text: Snoopy attended on 10/02/2020 (Monday)
+Metadata: {'month': 2, 'invoice_number': 'INV-2020-02', 'year': 2020, 'date': '2020-02-10', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #247
+ID: a873181b-fd0e-4a24-9d9f-1785f26ccdc4
+Text: Snoopy attended on 17/02/2020 (Monday)
+Metadata: {'month': 2, 'date': '2020-02-17', 'invoice_number': 'INV-2020-02', 'type': 'attendance', 'year': 2020}
+------------------------------------------------------------
+🔹 Document #248
+ID: b5e4cb0f-bebb-4fba-9941-e904e5706e9a
+Text: Snoopy attended on 24/02/2020 (Monday)
+Metadata: {'year': 2020, 'invoice_number': 'INV-2020-02', 'type': 'attendance', 'date': '2020-02-24', 'month': 2}
+------------------------------------------------------------
+🔹 Document #249
+ID: 92b50fed-69aa-4811-869f-21bf786af19b
+Text: Snoopy attended on 28/02/2020 (Friday)
+Metadata: {'invoice_number': 'INV-2020-02', 'date': '2020-02-28', 'type': 'attendance', 'year': 2020, 'month': 2}
+------------------------------------------------------------
+🔹 Document #250
+ID: 3ec78b35-024f-41b8-8717-501c606e2cc0
+Text: Snoopy attended on 03/03/2020 (Tuesday)
+Metadata: {'month': 3, 'type': 'attendance', 'year': 2020, 'date': '2020-03-03', 'invoice_number': 'INV-2020-03'}
+------------------------------------------------------------
+🔹 Document #251
+ID: 9e2ef7cf-c980-418f-be10-04540aa8a271
+Text: Snoopy attended on 10/03/2020 (Tuesday)
+Metadata: {'type': 'attendance', 'date': '2020-03-10', 'invoice_number': 'INV-2020-03', 'year': 2020, 'month': 3}
+------------------------------------------------------------
+🔹 Document #252
+ID: 55ec0396-cb4b-44d4-a078-101f7f31dfc8
+Text: Snoopy attended on 17/03/2020 (Tuesday)
+Metadata: {'month': 3, 'year': 2020, 'invoice_number': 'INV-2020-03', 'date': '2020-03-17', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #253
+ID: 38c99bea-c362-4e43-ba0c-4c700b6f64c0
+Text: Snoopy attended on 28/03/2020 (Saturday)
+Metadata: {'date': '2020-03-28', 'invoice_number': 'INV-2020-03', 'year': 2020, 'month': 3, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #254
+ID: 83dc8636-00d5-42c9-95df-8ad7cdd84dc4
+Text: Snoopy attended on 03/04/2020 (Friday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2020-04', 'date': '2020-04-03', 'year': 2020, 'month': 4}
+------------------------------------------------------------
+🔹 Document #255
+ID: 7c182172-be6f-438b-a1dd-41bb5191ef1e
+Text: Snoopy attended on 10/04/2020 (Friday)
+Metadata: {'type': 'attendance', 'date': '2020-04-10', 'month': 4, 'year': 2020, 'invoice_number': 'INV-2020-04'}
+------------------------------------------------------------
+🔹 Document #256
+ID: 78ee9329-8d61-4855-bb59-4091a2d6bdd6
+Text: Snoopy attended on 24/04/2020 (Friday)
+Metadata: {'invoice_number': 'INV-2020-04', 'year': 2020, 'type': 'attendance', 'date': '2020-04-24', 'month': 4}
+------------------------------------------------------------
+🔹 Document #257
+ID: c11d8b01-1aaa-4fe0-b7ff-c79983a7c9ea
+Text: Snoopy attended on 28/04/2020 (Tuesday)
+Metadata: {'type': 'attendance', 'month': 4, 'year': 2020, 'invoice_number': 'INV-2020-04', 'date': '2020-04-28'}
+------------------------------------------------------------
+🔹 Document #258
+ID: 58ca7736-836c-41ca-a309-67ea7417d7f6
+Text: Snoopy attended on 03/05/2020 (Sunday)
+Metadata: {'invoice_number': 'INV-2020-05', 'date': '2020-05-03', 'year': 2020, 'month': 5, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #259
+ID: 54ea21d0-6b4c-4e11-8761-79ccf0b7f856
+Text: Snoopy attended on 17/05/2020 (Sunday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2020-05', 'date': '2020-05-17', 'month': 5, 'year': 2020}
+------------------------------------------------------------
+🔹 Document #260
+ID: f703b085-3ed6-4463-b07c-54a4c2b58695
+Text: Snoopy attended on 24/05/2020 (Sunday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2020-05', 'date': '2020-05-24', 'month': 5, 'year': 2020}
+------------------------------------------------------------
+🔹 Document #261
+ID: b0cac483-7a56-48b9-ae47-841e94c8e6d3
+Text: Snoopy attended on 28/05/2020 (Thursday)
+Metadata: {'month': 5, 'type': 'attendance', 'year': 2020, 'invoice_number': 'INV-2020-05', 'date': '2020-05-28'}
+------------------------------------------------------------
+🔹 Document #262
+ID: 455ba923-6a50-4a76-9ab1-dd7c445567d6
+Text: Snoopy attended on 03/06/2020 (Wednesday)
+Metadata: {'invoice_number': 'INV-2020-06', 'month': 6, 'date': '2020-06-03', 'year': 2020, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #263
+ID: 9833f398-14f7-4c4c-abad-fa03dfbf3647
+Text: Snoopy attended on 10/06/2020 (Wednesday)
+Metadata: {'type': 'attendance', 'date': '2020-06-10', 'year': 2020, 'month': 6, 'invoice_number': 'INV-2020-06'}
+------------------------------------------------------------
+🔹 Document #264
+ID: f439cce6-0bd5-45d4-8f12-209772f9fc49
+Text: Snoopy attended on 24/06/2020 (Wednesday)
+Metadata: {'month': 6, 'date': '2020-06-24', 'type': 'attendance', 'year': 2020, 'invoice_number': 'INV-2020-06'}
+------------------------------------------------------------
+🔹 Document #265
+ID: dd01aaf7-6d6d-41f6-aae7-a2fec9e5cf61
+Text: Snoopy attended on 28/06/2020 (Sunday)
+Metadata: {'year': 2020, 'date': '2020-06-28', 'type': 'attendance', 'invoice_number': 'INV-2020-06', 'month': 6}
+------------------------------------------------------------
+🔹 Document #266
+ID: 960c8386-44bb-4dbb-bf45-28462eef90ca
+Text: Snoopy attended on 03/07/2020 (Friday)
+Metadata: {'year': 2020, 'type': 'attendance', 'date': '2020-07-03', 'invoice_number': 'INV-2020-07', 'month': 7}
+------------------------------------------------------------
+🔹 Document #267
+ID: de10c9f0-3d38-45be-a4f5-bbe7cd8671d5
+Text: Snoopy attended on 10/07/2020 (Friday)
+Metadata: {'date': '2020-07-10', 'invoice_number': 'INV-2020-07', 'month': 7, 'year': 2020, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #268
+ID: bc181f38-d4ac-41d9-b3bc-c795070af9b7
+Text: Snoopy attended on 17/07/2020 (Friday)
+Metadata: {'type': 'attendance', 'month': 7, 'year': 2020, 'date': '2020-07-17', 'invoice_number': 'INV-2020-07'}
+------------------------------------------------------------
+🔹 Document #269
+ID: 094900e7-23ba-4568-8d17-b0573746340e
+Text: Snoopy attended on 28/07/2020 (Tuesday)
+Metadata: {'month': 7, 'type': 'attendance', 'date': '2020-07-28', 'invoice_number': 'INV-2020-07', 'year': 2020}
+------------------------------------------------------------
+🔹 Document #270
+ID: ba567631-9ecd-4d07-986d-fb401aa39196
+Text: Snoopy attended on 03/08/2020 (Monday)
+Metadata: {'date': '2020-08-03', 'year': 2020, 'month': 8, 'type': 'attendance', 'invoice_number': 'INV-2020-08'}
+------------------------------------------------------------
+🔹 Document #271
+ID: 8c4778dd-9412-4cfd-9c39-599f8f92caaa
+Text: Snoopy attended on 10/08/2020 (Monday)
+Metadata: {'year': 2020, 'type': 'attendance', 'invoice_number': 'INV-2020-08', 'date': '2020-08-10', 'month': 8}
+------------------------------------------------------------
+🔹 Document #272
+ID: bee5c32e-a695-4831-890e-32636652db82
+Text: Snoopy attended on 17/08/2020 (Monday)
+Metadata: {'type': 'attendance', 'month': 8, 'year': 2020, 'invoice_number': 'INV-2020-08', 'date': '2020-08-17'}
+------------------------------------------------------------
+🔹 Document #273
+ID: f7c4e895-d136-44cf-970b-d2f12b0e559e
+Text: Snoopy attended on 24/08/2020 (Monday)
+Metadata: {'year': 2020, 'invoice_number': 'INV-2020-08', 'date': '2020-08-24', 'month': 8, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #274
+ID: 591bd011-873c-46e4-a6cb-89368700e135
+Text: Snoopy attended on 03/09/2020 (Thursday)
+Metadata: {'type': 'attendance', 'year': 2020, 'month': 9, 'date': '2020-09-03', 'invoice_number': 'INV-2020-09'}
+------------------------------------------------------------
+🔹 Document #275
+ID: dfb723c2-9345-47ce-a346-1217d28e794f
+Text: Snoopy attended on 10/09/2020 (Thursday)
+Metadata: {'date': '2020-09-10', 'invoice_number': 'INV-2020-09', 'year': 2020, 'month': 9, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #276
+ID: ca9cdc3e-d97b-4b71-b1cb-1375c67962dd
+Text: Snoopy attended on 24/09/2020 (Thursday)
+Metadata: {'type': 'attendance', 'date': '2020-09-24', 'year': 2020, 'invoice_number': 'INV-2020-09', 'month': 9}
+------------------------------------------------------------
+🔹 Document #277
+ID: c93ee91b-1f15-4a68-961f-6e4ac5a99b08
+Text: Snoopy attended on 28/09/2020 (Monday)
+Metadata: {'date': '2020-09-28', 'invoice_number': 'INV-2020-09', 'year': 2020, 'type': 'attendance', 'month': 9}
+------------------------------------------------------------
+🔹 Document #278
+ID: b3d050a2-d889-438a-b8d2-9f38c83aa876
+Text: Snoopy attended on 03/10/2020 (Saturday)
+Metadata: {'invoice_number': 'INV-2020-10', 'type': 'attendance', 'month': 10, 'year': 2020, 'date': '2020-10-03'}
+------------------------------------------------------------
+🔹 Document #279
+ID: f655f5e2-bb1d-431d-a2a4-d6fb0277cbd3
+Text: Snoopy attended on 10/10/2020 (Saturday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2020-10', 'date': '2020-10-10', 'year': 2020, 'month': 10}
+------------------------------------------------------------
+🔹 Document #280
+ID: 31497354-86d4-43a8-8239-8b7e47e5fc29
+Text: Snoopy attended on 24/10/2020 (Saturday)
+Metadata: {'date': '2020-10-24', 'year': 2020, 'type': 'attendance', 'invoice_number': 'INV-2020-10', 'month': 10}
+------------------------------------------------------------
+🔹 Document #281
+ID: 22d713f5-b0ad-4ed2-86c3-fae64d2c7458
+Text: Snoopy attended on 28/10/2020 (Wednesday)
+Metadata: {'date': '2020-10-28', 'invoice_number': 'INV-2020-10', 'year': 2020, 'type': 'attendance', 'month': 10}
+------------------------------------------------------------
+🔹 Document #282
+ID: d1d7b36d-6197-43aa-9e6e-84cc90840176
+Text: Snoopy attended on 03/11/2020 (Tuesday)
+Metadata: {'type': 'attendance', 'month': 11, 'year': 2020, 'invoice_number': 'INV-2020-11', 'date': '2020-11-03'}
+------------------------------------------------------------
+🔹 Document #283
+ID: d30c6755-7e90-4967-97ca-8256963967de
+Text: Snoopy attended on 10/11/2020 (Tuesday)
+Metadata: {'date': '2020-11-10', 'month': 11, 'invoice_number': 'INV-2020-11', 'type': 'attendance', 'year': 2020}
+------------------------------------------------------------
+🔹 Document #284
+ID: a29fa209-8be3-4a4d-9d17-855a27d3bad0
+Text: Snoopy attended on 17/11/2020 (Tuesday)
+Metadata: {'month': 11, 'date': '2020-11-17', 'type': 'attendance', 'invoice_number': 'INV-2020-11', 'year': 2020}
+------------------------------------------------------------
+🔹 Document #285
+ID: 6a5104ec-847c-4c81-b890-dc38d51a6cd4
+Text: Snoopy attended on 28/11/2020 (Saturday)
+Metadata: {'year': 2020, 'invoice_number': 'INV-2020-11', 'month': 11, 'type': 'attendance', 'date': '2020-11-28'}
+------------------------------------------------------------
+🔹 Document #286
+ID: 5246deb2-f7c8-4f92-bad9-fd2980afd3e5
+Text: Snoopy attended on 03/12/2020 (Thursday)
+Metadata: {'month': 12, 'invoice_number': 'INV-2020-12', 'date': '2020-12-03', 'type': 'attendance', 'year': 2020}
+------------------------------------------------------------
+🔹 Document #287
+ID: 11a56ced-2fc0-4dbe-900f-34aca54740f5
+Text: Snoopy attended on 10/12/2020 (Thursday)
+Metadata: {'year': 2020, 'type': 'attendance', 'month': 12, 'date': '2020-12-10', 'invoice_number': 'INV-2020-12'}
+------------------------------------------------------------
+🔹 Document #288
+ID: d23b625e-6e3c-4c11-b94a-e97ab0e69820
+Text: Snoopy attended on 17/12/2020 (Thursday)
+Metadata: {'date': '2020-12-17', 'invoice_number': 'INV-2020-12', 'month': 12, 'year': 2020, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #289
+ID: a5a420fc-d652-4d84-bb61-635d9d7928b1
+Text: Snoopy attended on 24/12/2020 (Thursday)
+Metadata: {'year': 2020, 'date': '2020-12-24', 'invoice_number': 'INV-2020-12', 'month': 12, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #290
+ID: c28971a0-d8d4-4c62-8771-a2e61a78a348
+Text: Snoopy attended on 03/01/2021 (Sunday)
+Metadata: {'year': 2021, 'type': 'attendance', 'month': 1, 'date': '2021-01-03', 'invoice_number': 'INV-2021-01'}
+------------------------------------------------------------
+🔹 Document #291
+ID: 9caf89ed-86d8-4091-bb8a-2c8faabe474b
+Text: Snoopy attended on 10/01/2021 (Sunday)
+Metadata: {'date': '2021-01-10', 'year': 2021, 'type': 'attendance', 'invoice_number': 'INV-2021-01', 'month': 1}
+------------------------------------------------------------
+🔹 Document #292
+ID: 294c79a6-dfa1-45fb-9fbb-f22bd51b1641
+Text: Snoopy attended on 17/01/2021 (Sunday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2021-01', 'month': 1, 'date': '2021-01-17', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #293
+ID: 46ad62fc-fc6f-47c0-9e2b-7f5910b3c8d9
+Text: Snoopy attended on 24/01/2021 (Sunday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2021-01', 'year': 2021, 'month': 1, 'date': '2021-01-24'}
+------------------------------------------------------------
+🔹 Document #294
+ID: 1518c2b5-2718-480f-b1ed-a172278d998a
+Text: Snoopy attended on 03/02/2021 (Wednesday)
+Metadata: {'month': 2, 'invoice_number': 'INV-2021-02', 'date': '2021-02-03', 'type': 'attendance', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #295
+ID: 357e7682-66c8-475c-8adb-731757d407b2
+Text: Snoopy attended on 10/02/2021 (Wednesday)
+Metadata: {'type': 'attendance', 'year': 2021, 'date': '2021-02-10', 'invoice_number': 'INV-2021-02', 'month': 2}
+------------------------------------------------------------
+🔹 Document #296
+ID: 85e651e0-7452-4913-9561-d9f0fd20b663
+Text: Snoopy attended on 17/02/2021 (Wednesday)
+Metadata: {'year': 2021, 'date': '2021-02-17', 'type': 'attendance', 'invoice_number': 'INV-2021-02', 'month': 2}
+------------------------------------------------------------
+🔹 Document #297
+ID: ca54a435-1de5-470f-8f6b-fa579975279c
+Text: Snoopy attended on 28/02/2021 (Sunday)
+Metadata: {'year': 2021, 'date': '2021-02-28', 'invoice_number': 'INV-2021-02', 'type': 'attendance', 'month': 2}
+------------------------------------------------------------
+🔹 Document #298
+ID: b3db074c-fc93-46fd-80a9-19d79791fbfb
+Text: Snoopy attended on 10/03/2021 (Wednesday)
+Metadata: {'type': 'attendance', 'month': 3, 'year': 2021, 'invoice_number': 'INV-2021-03', 'date': '2021-03-10'}
+------------------------------------------------------------
+🔹 Document #299
+ID: ef98883e-3da7-48ec-a912-7f921fec2b5a
+Text: Snoopy attended on 17/03/2021 (Wednesday)
+Metadata: {'type': 'attendance', 'month': 3, 'date': '2021-03-17', 'invoice_number': 'INV-2021-03', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #300
+ID: a7850e81-6747-4a36-8d46-0af95a6db780
+Text: Snoopy attended on 24/03/2021 (Wednesday)
+Metadata: {'date': '2021-03-24', 'year': 2021, 'month': 3, 'invoice_number': 'INV-2021-03', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #301
+ID: 733c904d-bf8f-4492-8536-c174c5777765
+Text: Snoopy attended on 28/03/2021 (Sunday)
+Metadata: {'year': 2021, 'date': '2021-03-28', 'invoice_number': 'INV-2021-03', 'type': 'attendance', 'month': 3}
+------------------------------------------------------------
+🔹 Document #302
+ID: a848c14c-f36c-49cb-864c-b4ea00205432
+Text: Snoopy attended on 03/04/2021 (Saturday)
+Metadata: {'month': 4, 'year': 2021, 'date': '2021-04-03', 'invoice_number': 'INV-2021-04', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #303
+ID: 1fbb9e81-769b-44a0-91e7-7fd75fba6255
+Text: Snoopy attended on 10/04/2021 (Saturday)
+Metadata: {'invoice_number': 'INV-2021-04', 'month': 4, 'date': '2021-04-10', 'type': 'attendance', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #304
+ID: 1fcd60e3-61ee-4beb-9be3-4a92ac12cc06
+Text: Snoopy attended on 17/04/2021 (Saturday)
+Metadata: {'month': 4, 'year': 2021, 'date': '2021-04-17', 'type': 'attendance', 'invoice_number': 'INV-2021-04'}
+------------------------------------------------------------
+🔹 Document #305
+ID: 816f338b-6e31-446a-acf9-a6b68a0d232f
+Text: Snoopy attended on 24/04/2021 (Saturday)
+Metadata: {'date': '2021-04-24', 'type': 'attendance', 'year': 2021, 'month': 4, 'invoice_number': 'INV-2021-04'}
+------------------------------------------------------------
+🔹 Document #306
+ID: 6537ada5-f70e-492d-9f9e-4c293eb54c73
+Text: Snoopy attended on 03/05/2021 (Monday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2021-05', 'month': 5, 'date': '2021-05-03', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #307
+ID: 4f6d5b9e-7f7d-4b40-9408-bf773cd8de70
+Text: Snoopy attended on 10/05/2021 (Monday)
+Metadata: {'month': 5, 'invoice_number': 'INV-2021-05', 'type': 'attendance', 'date': '2021-05-10', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #308
+ID: 7295717e-ae92-4046-be9d-d09033a3c61c
+Text: Snoopy attended on 24/05/2021 (Monday)
+Metadata: {'invoice_number': 'INV-2021-05', 'year': 2021, 'date': '2021-05-24', 'month': 5, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #309
+ID: 112ffc79-b0fa-44e2-adbf-dc4e090e6261
+Text: Snoopy attended on 28/05/2021 (Friday)
+Metadata: {'month': 5, 'date': '2021-05-28', 'type': 'attendance', 'invoice_number': 'INV-2021-05', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #310
+ID: 22ce4d98-6662-4645-b9ad-0fcdd50e9ad9
+Text: Snoopy attended on 03/06/2021 (Thursday)
+Metadata: {'date': '2021-06-03', 'year': 2021, 'invoice_number': 'INV-2021-06', 'type': 'attendance', 'month': 6}
+------------------------------------------------------------
+🔹 Document #311
+ID: 6f77adbe-b165-4619-abd7-e0776aba218a
+Text: Snoopy attended on 10/06/2021 (Thursday)
+Metadata: {'date': '2021-06-10', 'type': 'attendance', 'year': 2021, 'month': 6, 'invoice_number': 'INV-2021-06'}
+------------------------------------------------------------
+🔹 Document #312
+ID: 2a2f4468-ce34-404d-9008-8d5de9d36754
+Text: Snoopy attended on 24/06/2021 (Thursday)
+Metadata: {'month': 6, 'invoice_number': 'INV-2021-06', 'type': 'attendance', 'date': '2021-06-24', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #313
+ID: 9ba10db4-aa7a-472f-a443-0fdd5284c9e4
+Text: Snoopy attended on 28/06/2021 (Monday)
+Metadata: {'date': '2021-06-28', 'invoice_number': 'INV-2021-06', 'year': 2021, 'type': 'attendance', 'month': 6}
+------------------------------------------------------------
+🔹 Document #314
+ID: 454393e8-00fc-4ed0-b131-a63aea0bb25d
+Text: Snoopy attended on 03/07/2021 (Saturday)
+Metadata: {'month': 7, 'type': 'attendance', 'year': 2021, 'invoice_number': 'INV-2021-07', 'date': '2021-07-03'}
+------------------------------------------------------------
+🔹 Document #315
+ID: 49f65a0e-84e6-4742-b285-46bd42649352
+Text: Snoopy attended on 10/07/2021 (Saturday)
+Metadata: {'date': '2021-07-10', 'month': 7, 'year': 2021, 'type': 'attendance', 'invoice_number': 'INV-2021-07'}
+------------------------------------------------------------
+🔹 Document #316
+ID: 16aa67b9-db4e-4f64-9f1b-fb514cfd92e1
+Text: Snoopy attended on 17/07/2021 (Saturday)
+Metadata: {'year': 2021, 'date': '2021-07-17', 'invoice_number': 'INV-2021-07', 'type': 'attendance', 'month': 7}
+------------------------------------------------------------
+🔹 Document #317
+ID: d16917b9-bed3-47eb-a670-db1de8f8299c
+Text: Snoopy attended on 28/07/2021 (Wednesday)
+Metadata: {'date': '2021-07-28', 'type': 'attendance', 'month': 7, 'invoice_number': 'INV-2021-07', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #318
+ID: b7843657-1a0a-49bb-91ff-6f881cdd7fc6
+Text: Snoopy attended on 03/08/2021 (Tuesday)
+Metadata: {'year': 2021, 'invoice_number': 'INV-2021-08', 'date': '2021-08-03', 'type': 'attendance', 'month': 8}
+------------------------------------------------------------
+🔹 Document #319
+ID: 5bdf1e72-c8ef-4172-9f8f-7606eb626b28
+Text: Snoopy attended on 10/08/2021 (Tuesday)
+Metadata: {'invoice_number': 'INV-2021-08', 'year': 2021, 'date': '2021-08-10', 'month': 8, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #320
+ID: f91493e4-4dee-4834-914b-645c21a0242d
+Text: Snoopy attended on 17/08/2021 (Tuesday)
+Metadata: {'invoice_number': 'INV-2021-08', 'year': 2021, 'month': 8, 'date': '2021-08-17', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #321
+ID: 97a9d489-9dd8-4d2c-a49a-a8c88b6aad28
+Text: Snoopy attended on 24/08/2021 (Tuesday)
+Metadata: {'month': 8, 'invoice_number': 'INV-2021-08', 'type': 'attendance', 'date': '2021-08-24', 'year': 2021}
+------------------------------------------------------------
+🔹 Document #322
+ID: 5e90c7e6-8d46-42a1-9eff-bf9a3f2665db
+Text: Snoopy attended on 10/09/2021 (Friday)
+Metadata: {'month': 9, 'year': 2021, 'type': 'attendance', 'date': '2021-09-10', 'invoice_number': 'INV-2021-09'}
+------------------------------------------------------------
+🔹 Document #323
+ID: dd5cec66-7c00-49a9-b495-65fe5fe1ca23
+Text: Snoopy attended on 17/09/2021 (Friday)
+Metadata: {'invoice_number': 'INV-2021-09', 'month': 9, 'year': 2021, 'date': '2021-09-17', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #324
+ID: b10729e3-173f-4091-9cbb-fa3cb836b2e4
+Text: Snoopy attended on 24/09/2021 (Friday)
+Metadata: {'month': 9, 'type': 'attendance', 'year': 2021, 'invoice_number': 'INV-2021-09', 'date': '2021-09-24'}
+------------------------------------------------------------
+🔹 Document #325
+ID: 663b7b9e-5646-4488-ab1d-803004354e17
+Text: Snoopy attended on 28/09/2021 (Tuesday)
+Metadata: {'date': '2021-09-28', 'invoice_number': 'INV-2021-09', 'type': 'attendance', 'year': 2021, 'month': 9}
+------------------------------------------------------------
+🔹 Document #326
+ID: 4066c5a7-847c-4685-9e1f-24e8882f17d1
+Text: Snoopy attended on 03/10/2021 (Sunday)
+Metadata: {'date': '2021-10-03', 'invoice_number': 'INV-2021-10', 'year': 2021, 'month': 10, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #327
+ID: 7437a250-e07b-404d-a97f-60d658e9d680
+Text: Snoopy attended on 17/10/2021 (Sunday)
+Metadata: {'invoice_number': 'INV-2021-10', 'year': 2021, 'date': '2021-10-17', 'type': 'attendance', 'month': 10}
+------------------------------------------------------------
+🔹 Document #328
+ID: 2b58737f-a18d-426d-83d8-1efa5207e291
+Text: Snoopy attended on 24/10/2021 (Sunday)
+Metadata: {'invoice_number': 'INV-2021-10', 'type': 'attendance', 'year': 2021, 'date': '2021-10-24', 'month': 10}
+------------------------------------------------------------
+🔹 Document #329
+ID: ca85f0d1-f669-4106-afb9-62b83aa1bd16
+Text: Snoopy attended on 28/10/2021 (Thursday)
+Metadata: {'type': 'attendance', 'date': '2021-10-28', 'invoice_number': 'INV-2021-10', 'year': 2021, 'month': 10}
+------------------------------------------------------------
+🔹 Document #330
+ID: 59a602e3-e865-4481-832f-87425fea7f30
+Text: Snoopy attended on 03/11/2021 (Wednesday)
+Metadata: {'date': '2021-11-03', 'year': 2021, 'type': 'attendance', 'month': 11, 'invoice_number': 'INV-2021-11'}
+------------------------------------------------------------
+🔹 Document #331
+ID: c56d689e-8d4c-4ecf-8bfc-82262a103ea5
+Text: Snoopy attended on 10/11/2021 (Wednesday)
+Metadata: {'date': '2021-11-10', 'year': 2021, 'type': 'attendance', 'invoice_number': 'INV-2021-11', 'month': 11}
+------------------------------------------------------------
+🔹 Document #332
+ID: 8aed0a42-74ae-43c6-a2f0-9d99fa4d039b
+Text: Snoopy attended on 17/11/2021 (Wednesday)
+Metadata: {'year': 2021, 'invoice_number': 'INV-2021-11', 'date': '2021-11-17', 'month': 11, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #333
+ID: c942b2e4-74e7-4764-9742-897e69e707b2
+Text: Snoopy attended on 24/11/2021 (Wednesday)
+Metadata: {'year': 2021, 'type': 'attendance', 'date': '2021-11-24', 'month': 11, 'invoice_number': 'INV-2021-11'}
+------------------------------------------------------------
+🔹 Document #334
+ID: b9b3954a-f710-450a-994a-077dc287f8a2
+Text: Snoopy attended on 03/12/2021 (Friday)
+Metadata: {'year': 2021, 'date': '2021-12-03', 'month': 12, 'type': 'attendance', 'invoice_number': 'INV-2021-12'}
+------------------------------------------------------------
+🔹 Document #335
+ID: 32bd8aa3-17e3-4668-9456-4d0e86ef4eaa
+Text: Snoopy attended on 10/12/2021 (Friday)
+Metadata: {'month': 12, 'invoice_number': 'INV-2021-12', 'year': 2021, 'type': 'attendance', 'date': '2021-12-10'}
+------------------------------------------------------------
+🔹 Document #336
+ID: 14a45a72-9014-4f96-a519-6b394970bf57
+Text: Snoopy attended on 17/12/2021 (Friday)
+Metadata: {'month': 12, 'year': 2021, 'type': 'attendance', 'invoice_number': 'INV-2021-12', 'date': '2021-12-17'}
+------------------------------------------------------------
+🔹 Document #337
+ID: 1d7324f2-c056-4d1d-9325-3f5ce0258b5e
+Text: Snoopy attended on 24/12/2021 (Friday)
+Metadata: {'month': 12, 'year': 2021, 'type': 'attendance', 'date': '2021-12-24', 'invoice_number': 'INV-2021-12'}
+------------------------------------------------------------
+🔹 Document #338
+ID: e0bc4bfa-c678-4e77-bde4-20f423a59bd2
+Text: Snoopy attended on 03/01/2022 (Monday)
+Metadata: {'month': 1, 'invoice_number': 'INV-2022-01', 'date': '2022-01-03', 'type': 'attendance', 'year': 2022}
+------------------------------------------------------------
+🔹 Document #339
+ID: 5f71eec0-3358-4751-bdbb-84448967cb4c
+Text: Snoopy attended on 10/01/2022 (Monday)
+Metadata: {'invoice_number': 'INV-2022-01', 'year': 2022, 'month': 1, 'type': 'attendance', 'date': '2022-01-10'}
+------------------------------------------------------------
+🔹 Document #340
+ID: 66d90150-947b-41bc-9f53-3291ac550589
+Text: Snoopy attended on 24/01/2022 (Monday)
+Metadata: {'date': '2022-01-24', 'month': 1, 'year': 2022, 'invoice_number': 'INV-2022-01', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #341
+ID: 81729c35-b377-4802-9504-45df80ae9c17
+Text: Snoopy attended on 28/01/2022 (Friday)
+Metadata: {'date': '2022-01-28', 'type': 'attendance', 'invoice_number': 'INV-2022-01', 'year': 2022, 'month': 1}
+------------------------------------------------------------
+🔹 Document #342
+ID: 2bcd8021-c211-4361-9acf-43b3c1c84013
+Text: Snoopy attended on 10/02/2022 (Thursday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2022-02', 'date': '2022-02-10', 'year': 2022, 'month': 2}
+------------------------------------------------------------
+🔹 Document #343
+ID: 06478646-6f99-4420-b78f-8727575f7ac5
+Text: Snoopy attended on 17/02/2022 (Thursday)
+Metadata: {'type': 'attendance', 'year': 2022, 'invoice_number': 'INV-2022-02', 'month': 2, 'date': '2022-02-17'}
+------------------------------------------------------------
+🔹 Document #344
+ID: 4a1832a5-c976-499f-84e8-d4ca46c4c3e1
+Text: Snoopy attended on 24/02/2022 (Thursday)
+Metadata: {'year': 2022, 'date': '2022-02-24', 'invoice_number': 'INV-2022-02', 'type': 'attendance', 'month': 2}
+------------------------------------------------------------
+🔹 Document #345
+ID: 88ae3754-1dec-4d1e-bdfb-343317e7863a
+Text: Snoopy attended on 28/02/2022 (Monday)
+Metadata: {'month': 2, 'year': 2022, 'invoice_number': 'INV-2022-02', 'type': 'attendance', 'date': '2022-02-28'}
+------------------------------------------------------------
+🔹 Document #346
+ID: b81c89a0-4b76-43c0-8dcc-2942655b9e37
+Text: Snoopy attended on 03/03/2022 (Thursday)
+Metadata: {'date': '2022-03-03', 'year': 2022, 'type': 'attendance', 'invoice_number': 'INV-2022-03', 'month': 3}
+------------------------------------------------------------
+🔹 Document #347
+ID: 0e27fd9f-b823-44a7-928f-10fd50568ead
+Text: Snoopy attended on 10/03/2022 (Thursday)
+Metadata: {'date': '2022-03-10', 'type': 'attendance', 'invoice_number': 'INV-2022-03', 'month': 3, 'year': 2022}
+------------------------------------------------------------
+🔹 Document #348
+ID: b8afb116-afdd-4f21-ae9f-d999a3135179
+Text: Snoopy attended on 17/03/2022 (Thursday)
+Metadata: {'invoice_number': 'INV-2022-03', 'date': '2022-03-17', 'year': 2022, 'month': 3, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #349
+ID: fdc88e65-d867-489e-9001-447095712517
+Text: Snoopy attended on 24/03/2022 (Thursday)
+Metadata: {'date': '2022-03-24', 'month': 3, 'year': 2022, 'invoice_number': 'INV-2022-03', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #350
+ID: f0a6c3ac-d0f1-4b01-b4af-6a58f89c473f
+Text: Snoopy attended on 03/04/2022 (Sunday)
+Metadata: {'year': 2022, 'invoice_number': 'INV-2022-04', 'type': 'attendance', 'date': '2022-04-03', 'month': 4}
+------------------------------------------------------------
+🔹 Document #351
+ID: a91dff13-31aa-40a3-837b-7526641d8bc0
+Text: Snoopy attended on 10/04/2022 (Sunday)
+Metadata: {'month': 4, 'date': '2022-04-10', 'invoice_number': 'INV-2022-04', 'type': 'attendance', 'year': 2022}
+------------------------------------------------------------
+🔹 Document #352
+ID: 9d683e36-fd68-413f-b6f7-3cd6644bf480
+Text: Snoopy attended on 24/04/2022 (Sunday)
+Metadata: {'date': '2022-04-24', 'year': 2022, 'month': 4, 'invoice_number': 'INV-2022-04', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #353
+ID: e8b070f1-18db-44d1-9102-c43df108c761
+Text: Snoopy attended on 28/04/2022 (Thursday)
+Metadata: {'date': '2022-04-28', 'month': 4, 'year': 2022, 'type': 'attendance', 'invoice_number': 'INV-2022-04'}
+------------------------------------------------------------
+🔹 Document #354
+ID: 2fcfb827-76a8-4839-8ec5-771c98e206bc
+Text: Snoopy attended on 03/05/2022 (Tuesday)
+Metadata: {'year': 2022, 'month': 5, 'type': 'attendance', 'invoice_number': 'INV-2022-05', 'date': '2022-05-03'}
+------------------------------------------------------------
+🔹 Document #355
+ID: 23b8713b-dfa6-4a61-b1a6-ac6981504b63
+Text: Snoopy attended on 10/05/2022 (Tuesday)
+Metadata: {'type': 'attendance', 'month': 5, 'date': '2022-05-10', 'invoice_number': 'INV-2022-05', 'year': 2022}
+------------------------------------------------------------
+🔹 Document #356
+ID: 7b36411c-ca31-4572-b178-000bf7da0b73
+Text: Snoopy attended on 17/05/2022 (Tuesday)
+Metadata: {'invoice_number': 'INV-2022-05', 'month': 5, 'type': 'attendance', 'date': '2022-05-17', 'year': 2022}
+------------------------------------------------------------
+🔹 Document #357
+ID: 4444e4bd-59e8-4521-a01c-3115ffff0dbb
+Text: Snoopy attended on 28/05/2022 (Saturday)
+Metadata: {'invoice_number': 'INV-2022-05', 'year': 2022, 'month': 5, 'type': 'attendance', 'date': '2022-05-28'}
+------------------------------------------------------------
+🔹 Document #358
+ID: f044af63-c78d-40d6-8635-78ad6c547eea
+Text: Snoopy attended on 03/06/2022 (Friday)
+Metadata: {'type': 'attendance', 'year': 2022, 'month': 6, 'date': '2022-06-03', 'invoice_number': 'INV-2022-06'}
+------------------------------------------------------------
+🔹 Document #359
+ID: f4586e2d-ef59-4e7e-b5cc-327bcca9a03a
+Text: Snoopy attended on 10/06/2022 (Friday)
+Metadata: {'invoice_number': 'INV-2022-06', 'year': 2022, 'month': 6, 'date': '2022-06-10', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #360
+ID: 6324914b-5208-4a91-a1f9-d8533dc7d13f
+Text: Snoopy attended on 24/06/2022 (Friday)
+Metadata: {'month': 6, 'year': 2022, 'invoice_number': 'INV-2022-06', 'date': '2022-06-24', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #361
+ID: 8da3669b-7cd4-4097-bed5-9889a32f85eb
+Text: Snoopy attended on 28/06/2022 (Tuesday)
+Metadata: {'month': 6, 'type': 'attendance', 'invoice_number': 'INV-2022-06', 'year': 2022, 'date': '2022-06-28'}
+------------------------------------------------------------
+🔹 Document #362
+ID: 9a0b5b4c-baad-4056-99c5-32e492bc2430
+Text: Snoopy attended on 03/07/2022 (Sunday)
+Metadata: {'month': 7, 'invoice_number': 'INV-2022-07', 'date': '2022-07-03', 'year': 2022, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #363
+ID: 965fd449-ec96-46d1-b4a5-c696de5dcd25
+Text: Snoopy attended on 17/07/2022 (Sunday)
+Metadata: {'month': 7, 'type': 'attendance', 'year': 2022, 'date': '2022-07-17', 'invoice_number': 'INV-2022-07'}
+------------------------------------------------------------
+🔹 Document #364
+ID: 8cc4bb47-b5e1-4756-b308-863d22ba131c
+Text: Snoopy attended on 24/07/2022 (Sunday)
+Metadata: {'date': '2022-07-24', 'month': 7, 'type': 'attendance', 'year': 2022, 'invoice_number': 'INV-2022-07'}
+------------------------------------------------------------
+🔹 Document #365
+ID: 70700353-c910-42bf-be2a-8903a99b9d92
+Text: Snoopy attended on 28/07/2022 (Thursday)
+Metadata: {'date': '2022-07-28', 'invoice_number': 'INV-2022-07', 'type': 'attendance', 'year': 2022, 'month': 7}
+------------------------------------------------------------
+🔹 Document #366
+ID: 2762755a-1095-4ed8-bbd8-d8322d4eb791
+Text: Snoopy attended on 10/08/2022 (Wednesday)
+Metadata: {'month': 8, 'invoice_number': 'INV-2022-08', 'year': 2022, 'date': '2022-08-10', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #367
+ID: 6638fe84-afd6-43b6-9cfa-693847342b21
+Text: Snoopy attended on 17/08/2022 (Wednesday)
+Metadata: {'date': '2022-08-17', 'invoice_number': 'INV-2022-08', 'year': 2022, 'month': 8, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #368
+ID: 13b79119-396c-4d8e-bf98-6c63e15fb95a
+Text: Snoopy attended on 24/08/2022 (Wednesday)
+Metadata: {'date': '2022-08-24', 'invoice_number': 'INV-2022-08', 'type': 'attendance', 'year': 2022, 'month': 8}
+------------------------------------------------------------
+🔹 Document #369
+ID: 670b713a-1429-4e47-bcfa-ca6210a443ed
+Text: Snoopy attended on 28/08/2022 (Sunday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2022-08', 'year': 2022, 'date': '2022-08-28', 'month': 8}
+------------------------------------------------------------
+🔹 Document #370
+ID: 4c065453-dbb1-4b90-a816-2772c862ffd1
+Text: Snoopy attended on 03/09/2022 (Saturday)
+Metadata: {'date': '2022-09-03', 'invoice_number': 'INV-2022-09', 'year': 2022, 'month': 9, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #371
+ID: e0a09a69-8bb3-4584-b72a-ed93834d533a
+Text: Snoopy attended on 10/09/2022 (Saturday)
+Metadata: {'invoice_number': 'INV-2022-09', 'month': 9, 'type': 'attendance', 'year': 2022, 'date': '2022-09-10'}
+------------------------------------------------------------
+🔹 Document #372
+ID: d5c6c949-cb41-41aa-acf0-21eef92bf097
+Text: Snoopy attended on 17/09/2022 (Saturday)
+Metadata: {'invoice_number': 'INV-2022-09', 'type': 'attendance', 'year': 2022, 'month': 9, 'date': '2022-09-17'}
+------------------------------------------------------------
+🔹 Document #373
+ID: 96ecb58a-fac7-4c75-9d21-1d15cc0d4555
+Text: Snoopy attended on 24/09/2022 (Saturday)
+Metadata: {'date': '2022-09-24', 'type': 'attendance', 'invoice_number': 'INV-2022-09', 'year': 2022, 'month': 9}
+------------------------------------------------------------
+🔹 Document #374
+ID: 12fd3a83-0137-464c-8e11-44b39de5b55f
+Text: Snoopy attended on 10/10/2022 (Monday)
+Metadata: {'month': 10, 'type': 'attendance', 'year': 2022, 'invoice_number': 'INV-2022-10', 'date': '2022-10-10'}
+------------------------------------------------------------
+🔹 Document #375
+ID: 8e888c5c-7866-4426-8e36-8809bf81e1db
+Text: Snoopy attended on 17/10/2022 (Monday)
+Metadata: {'month': 10, 'year': 2022, 'invoice_number': 'INV-2022-10', 'date': '2022-10-17', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #376
+ID: 31e396d6-eefd-4742-a2fe-88dddfcd1840
+Text: Snoopy attended on 24/10/2022 (Monday)
+Metadata: {'invoice_number': 'INV-2022-10', 'type': 'attendance', 'date': '2022-10-24', 'month': 10, 'year': 2022}
+------------------------------------------------------------
+🔹 Document #377
+ID: d0991d49-5892-44fe-8ae6-96911beacb07
+Text: Snoopy attended on 28/10/2022 (Friday)
+Metadata: {'type': 'attendance', 'date': '2022-10-28', 'year': 2022, 'invoice_number': 'INV-2022-10', 'month': 10}
+------------------------------------------------------------
+🔹 Document #378
+ID: 457660b6-a0d1-432e-89d8-2eac2049ba17
+Text: Snoopy attended on 03/11/2022 (Thursday)
+Metadata: {'year': 2022, 'invoice_number': 'INV-2022-11', 'month': 11, 'type': 'attendance', 'date': '2022-11-03'}
+------------------------------------------------------------
+🔹 Document #379
+ID: 03563c5a-87dd-4ec8-a801-554481d16512
+Text: Snoopy attended on 10/11/2022 (Thursday)
+Metadata: {'date': '2022-11-10', 'month': 11, 'type': 'attendance', 'year': 2022, 'invoice_number': 'INV-2022-11'}
+------------------------------------------------------------
+🔹 Document #380
+ID: c0384ec0-272c-4708-beff-72ec16bcc11d
+Text: Snoopy attended on 17/11/2022 (Thursday)
+Metadata: {'date': '2022-11-17', 'invoice_number': 'INV-2022-11', 'type': 'attendance', 'month': 11, 'year': 2022}
+------------------------------------------------------------
+🔹 Document #381
+ID: e87a98f1-60da-4c5c-94d4-94033f7fd495
+Text: Snoopy attended on 24/11/2022 (Thursday)
+Metadata: {'date': '2022-11-24', 'invoice_number': 'INV-2022-11', 'type': 'attendance', 'month': 11, 'year': 2022}
+------------------------------------------------------------
+🔹 Document #382
+ID: cf8a0d09-31b7-4fd5-b92a-ad60bc44745d
+Text: Snoopy attended on 10/12/2022 (Saturday)
+Metadata: {'date': '2022-12-10', 'year': 2022, 'invoice_number': 'INV-2022-12', 'month': 12, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #383
+ID: f32a6655-3c18-4106-8107-1f10e694425b
+Text: Snoopy attended on 17/12/2022 (Saturday)
+Metadata: {'year': 2022, 'type': 'attendance', 'month': 12, 'date': '2022-12-17', 'invoice_number': 'INV-2022-12'}
+------------------------------------------------------------
+🔹 Document #384
+ID: fdbcd7fc-fd5d-4bf1-8120-6ed72493cfad
+Text: Snoopy attended on 24/12/2022 (Saturday)
+Metadata: {'year': 2022, 'date': '2022-12-24', 'month': 12, 'invoice_number': 'INV-2022-12', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #385
+ID: 0263b5de-815f-4c6e-b9a8-8649ebd3934c
+Text: Snoopy attended on 28/12/2022 (Wednesday)
+Metadata: {'invoice_number': 'INV-2022-12', 'year': 2022, 'month': 12, 'type': 'attendance', 'date': '2022-12-28'}
+------------------------------------------------------------
+🔹 Document #386
+ID: 7e5eaa3c-8cde-464c-bc66-e6a2577ef7e5
+Text: Snoopy attended on 03/01/2023 (Tuesday)
+Metadata: {'date': '2023-01-03', 'invoice_number': 'INV-2023-01', 'year': 2023, 'type': 'attendance', 'month': 1}
+------------------------------------------------------------
+🔹 Document #387
+ID: 0019435f-edb7-4699-af39-443106d9b800
+Text: Snoopy attended on 17/01/2023 (Tuesday)
+Metadata: {'date': '2023-01-17', 'year': 2023, 'invoice_number': 'INV-2023-01', 'month': 1, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #388
+ID: 721d0666-e3b4-42bf-b771-dd00ef866dd8
+Text: Snoopy attended on 24/01/2023 (Tuesday)
+Metadata: {'month': 1, 'year': 2023, 'invoice_number': 'INV-2023-01', 'date': '2023-01-24', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #389
+ID: a4c35218-5bab-4e0d-b664-86363ce518ec
+Text: Snoopy attended on 28/01/2023 (Saturday)
+Metadata: {'invoice_number': 'INV-2023-01', 'year': 2023, 'date': '2023-01-28', 'month': 1, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #390
+ID: 6ec76d54-8f0a-4348-9fee-5fbd00849a71
+Text: Snoopy attended on 03/02/2023 (Friday)
+Metadata: {'invoice_number': 'INV-2023-02', 'month': 2, 'type': 'attendance', 'year': 2023, 'date': '2023-02-03'}
+------------------------------------------------------------
+🔹 Document #391
+ID: 06cfd2a5-72d6-42c7-8c84-ef444b5977aa
+Text: Snoopy attended on 10/02/2023 (Friday)
+Metadata: {'date': '2023-02-10', 'invoice_number': 'INV-2023-02', 'type': 'attendance', 'month': 2, 'year': 2023}
+------------------------------------------------------------
+🔹 Document #392
+ID: 02498841-7c0a-4eb1-954c-ee28e92ea9de
+Text: Snoopy attended on 24/02/2023 (Friday)
+Metadata: {'date': '2023-02-24', 'invoice_number': 'INV-2023-02', 'type': 'attendance', 'year': 2023, 'month': 2}
+------------------------------------------------------------
+🔹 Document #393
+ID: 2373691b-4f2d-4f4c-86b3-65f57831c31a
+Text: Snoopy attended on 28/02/2023 (Tuesday)
+Metadata: {'date': '2023-02-28', 'month': 2, 'year': 2023, 'invoice_number': 'INV-2023-02', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #394
+ID: 474b5f80-7664-43ac-9da4-81d316d32c25
+Text: Snoopy attended on 03/03/2023 (Friday)
+Metadata: {'year': 2023, 'type': 'attendance', 'month': 3, 'date': '2023-03-03', 'invoice_number': 'INV-2023-03'}
+------------------------------------------------------------
+🔹 Document #395
+ID: f3243158-4d1d-48b8-9bd6-682d3c368e09
+Text: Snoopy attended on 10/03/2023 (Friday)
+Metadata: {'type': 'attendance', 'date': '2023-03-10', 'invoice_number': 'INV-2023-03', 'month': 3, 'year': 2023}
+------------------------------------------------------------
+🔹 Document #396
+ID: 9f1d8153-cf33-41a5-83a0-c47b59e3045b
+Text: Snoopy attended on 17/03/2023 (Friday)
+Metadata: {'month': 3, 'year': 2023, 'date': '2023-03-17', 'type': 'attendance', 'invoice_number': 'INV-2023-03'}
+------------------------------------------------------------
+🔹 Document #397
+ID: 93e43f85-0d47-4add-9b16-5a7799be701e
+Text: Snoopy attended on 24/03/2023 (Friday)
+Metadata: {'date': '2023-03-24', 'type': 'attendance', 'invoice_number': 'INV-2023-03', 'month': 3, 'year': 2023}
+------------------------------------------------------------
+🔹 Document #398
+ID: 25594197-065e-419c-a698-207d13ce28f9
+Text: Snoopy attended on 10/04/2023 (Monday)
+Metadata: {'invoice_number': 'INV-2023-04', 'month': 4, 'year': 2023, 'date': '2023-04-10', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #399
+ID: 0ad3a0e2-df1a-4f95-82ff-923bcb8d0bc8
+Text: Snoopy attended on 17/04/2023 (Monday)
+Metadata: {'year': 2023, 'invoice_number': 'INV-2023-04', 'date': '2023-04-17', 'month': 4, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #400
+ID: df6a1c92-9813-4ce7-aa1b-25f5a71c2e1d
+Text: Snoopy attended on 24/04/2023 (Monday)
+Metadata: {'year': 2023, 'invoice_number': 'INV-2023-04', 'type': 'attendance', 'date': '2023-04-24', 'month': 4}
+------------------------------------------------------------
+🔹 Document #401
+ID: 9e714fbc-8772-4ecd-a277-027cc939198d
+Text: Snoopy attended on 28/04/2023 (Friday)
+Metadata: {'invoice_number': 'INV-2023-04', 'date': '2023-04-28', 'month': 4, 'year': 2023, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #402
+ID: aba0af63-d447-415a-b5ad-c6fd7491dbfa
+Text: Snoopy attended on 03/05/2023 (Wednesday)
+Metadata: {'month': 5, 'invoice_number': 'INV-2023-05', 'year': 2023, 'type': 'attendance', 'date': '2023-05-03'}
+------------------------------------------------------------
+🔹 Document #403
+ID: 4397c67b-e2f1-42cd-9be6-dcb905b81207
+Text: Snoopy attended on 10/05/2023 (Wednesday)
+Metadata: {'type': 'attendance', 'year': 2023, 'month': 5, 'invoice_number': 'INV-2023-05', 'date': '2023-05-10'}
+------------------------------------------------------------
+🔹 Document #404
+ID: 53f16e2e-8d10-4e91-856b-8f4d36298daf
+Text: Snoopy attended on 17/05/2023 (Wednesday)
+Metadata: {'month': 5, 'date': '2023-05-17', 'type': 'attendance', 'invoice_number': 'INV-2023-05', 'year': 2023}
+------------------------------------------------------------
+🔹 Document #405
+ID: 53efdc5a-a581-4a75-af1e-dd60a02a99bf
+Text: Snoopy attended on 24/05/2023 (Wednesday)
+Metadata: {'month': 5, 'date': '2023-05-24', 'type': 'attendance', 'year': 2023, 'invoice_number': 'INV-2023-05'}
+------------------------------------------------------------
+🔹 Document #406
+ID: 0b17f19d-08a1-4ee9-accf-1573380274be
+Text: Snoopy attended on 03/06/2023 (Saturday)
+Metadata: {'year': 2023, 'month': 6, 'date': '2023-06-03', 'type': 'attendance', 'invoice_number': 'INV-2023-06'}
+------------------------------------------------------------
+🔹 Document #407
+ID: 794ac1e5-3f92-4bfc-81ad-f1c3049f2430
+Text: Snoopy attended on 10/06/2023 (Saturday)
+Metadata: {'type': 'attendance', 'date': '2023-06-10', 'year': 2023, 'invoice_number': 'INV-2023-06', 'month': 6}
+------------------------------------------------------------
+🔹 Document #408
+ID: 450dcd84-8991-4a21-b3ec-e7030189f8de
+Text: Snoopy attended on 17/06/2023 (Saturday)
+Metadata: {'date': '2023-06-17', 'year': 2023, 'month': 6, 'invoice_number': 'INV-2023-06', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #409
+ID: 8e7ac581-3436-430f-86a4-7dbafb5cfe5d
+Text: Snoopy attended on 24/06/2023 (Saturday)
+Metadata: {'invoice_number': 'INV-2023-06', 'type': 'attendance', 'year': 2023, 'date': '2023-06-24', 'month': 6}
+------------------------------------------------------------
+🔹 Document #410
+ID: 5278db44-8f37-415c-a457-b2e7762940fe
+Text: Snoopy attended on 03/07/2023 (Monday)
+Metadata: {'date': '2023-07-03', 'month': 7, 'year': 2023, 'type': 'attendance', 'invoice_number': 'INV-2023-07'}
+------------------------------------------------------------
+🔹 Document #411
+ID: 960aa414-7a37-4f32-b72c-5356b6623f8a
+Text: Snoopy attended on 17/07/2023 (Monday)
+Metadata: {'date': '2023-07-17', 'type': 'attendance', 'year': 2023, 'invoice_number': 'INV-2023-07', 'month': 7}
+------------------------------------------------------------
+🔹 Document #412
+ID: 4a6af152-73f0-4241-84f8-58919b0e5c98
+Text: Snoopy attended on 24/07/2023 (Monday)
+Metadata: {'invoice_number': 'INV-2023-07', 'type': 'attendance', 'year': 2023, 'month': 7, 'date': '2023-07-24'}
+------------------------------------------------------------
+🔹 Document #413
+ID: 1df6dfc4-435f-4c25-9a8f-72df03f341b2
+Text: Snoopy attended on 28/07/2023 (Friday)
+Metadata: {'date': '2023-07-28', 'month': 7, 'year': 2023, 'invoice_number': 'INV-2023-07', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #414
+ID: 6ee3ce25-69a7-4991-b3da-b5a5320ad34d
+Text: Snoopy attended on 10/08/2023 (Thursday)
+Metadata: {'date': '2023-08-10', 'month': 8, 'year': 2023, 'type': 'attendance', 'invoice_number': 'INV-2023-08'}
+------------------------------------------------------------
+🔹 Document #415
+ID: 7f533cf1-fe47-456e-bb33-e626c00b42dc
+Text: Snoopy attended on 17/08/2023 (Thursday)
+Metadata: {'date': '2023-08-17', 'type': 'attendance', 'invoice_number': 'INV-2023-08', 'year': 2023, 'month': 8}
+------------------------------------------------------------
+🔹 Document #416
+ID: b50e615a-43b5-4309-8f94-13e7ae16bdf9
+Text: Snoopy attended on 24/08/2023 (Thursday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2023-08', 'date': '2023-08-24', 'year': 2023, 'month': 8}
+------------------------------------------------------------
+🔹 Document #417
+ID: a4bafdda-5965-483c-99d4-0b2b8d45237c
+Text: Snoopy attended on 28/08/2023 (Monday)
+Metadata: {'year': 2023, 'date': '2023-08-28', 'month': 8, 'invoice_number': 'INV-2023-08', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #418
+ID: 88c9c8f5-dbe7-4c3b-a163-e55fb99d58ad
+Text: Snoopy attended on 03/09/2023 (Sunday)
+Metadata: {'type': 'attendance', 'year': 2023, 'invoice_number': 'INV-2023-09', 'date': '2023-09-03', 'month': 9}
+------------------------------------------------------------
+🔹 Document #419
+ID: c0b9ebb7-3dc1-4ccd-96f9-446bcd9a74e9
+Text: Snoopy attended on 10/09/2023 (Sunday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2023-09', 'date': '2023-09-10', 'year': 2023, 'month': 9}
+------------------------------------------------------------
+🔹 Document #420
+ID: cf2ae5ce-2533-4e45-adf8-d82ba01623b3
+Text: Snoopy attended on 17/09/2023 (Sunday)
+Metadata: {'invoice_number': 'INV-2023-09', 'type': 'attendance', 'month': 9, 'date': '2023-09-17', 'year': 2023}
+------------------------------------------------------------
+🔹 Document #421
+ID: 50217090-0702-43ce-b8ca-faf47e031fc1
+Text: Snoopy attended on 28/09/2023 (Thursday)
+Metadata: {'invoice_number': 'INV-2023-09', 'type': 'attendance', 'month': 9, 'year': 2023, 'date': '2023-09-28'}
+------------------------------------------------------------
+🔹 Document #422
+ID: cb6572d8-9584-42e0-afb7-c8005b6af3c4
+Text: Snoopy attended on 03/10/2023 (Tuesday)
+Metadata: {'year': 2023, 'month': 10, 'type': 'attendance', 'date': '2023-10-03', 'invoice_number': 'INV-2023-10'}
+------------------------------------------------------------
+🔹 Document #423
+ID: 89ba4ce5-e203-41ef-a02b-ba10ad8f4ce6
+Text: Snoopy attended on 10/10/2023 (Tuesday)
+Metadata: {'year': 2023, 'type': 'attendance', 'invoice_number': 'INV-2023-10', 'month': 10, 'date': '2023-10-10'}
+------------------------------------------------------------
+🔹 Document #424
+ID: b567d4e1-972d-4ce7-b2b9-62592b2096fd
+Text: Snoopy attended on 17/10/2023 (Tuesday)
+Metadata: {'date': '2023-10-17', 'year': 2023, 'month': 10, 'type': 'attendance', 'invoice_number': 'INV-2023-10'}
+------------------------------------------------------------
+🔹 Document #425
+ID: 25cdcfa7-b233-45c1-bc48-e6118652ecf0
+Text: Snoopy attended on 28/10/2023 (Saturday)
+Metadata: {'invoice_number': 'INV-2023-10', 'type': 'attendance', 'date': '2023-10-28', 'month': 10, 'year': 2023}
+------------------------------------------------------------
+🔹 Document #426
+ID: c8e6b5a9-b33b-4826-9d30-c45763f87e8a
+Text: Snoopy attended on 03/11/2023 (Friday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2023-11', 'month': 11, 'date': '2023-11-03', 'year': 2023}
+------------------------------------------------------------
+🔹 Document #427
+ID: 76ec7ce9-b4c6-47f5-8911-2eaefd3af27f
+Text: Snoopy attended on 10/11/2023 (Friday)
+Metadata: {'month': 11, 'year': 2023, 'type': 'attendance', 'date': '2023-11-10', 'invoice_number': 'INV-2023-11'}
+------------------------------------------------------------
+🔹 Document #428
+ID: f24dc2a7-4edb-4556-9324-5aa45155bbd9
+Text: Snoopy attended on 24/11/2023 (Friday)
+Metadata: {'date': '2023-11-24', 'year': 2023, 'type': 'attendance', 'invoice_number': 'INV-2023-11', 'month': 11}
+------------------------------------------------------------
+🔹 Document #429
+ID: 218c019d-c5c5-40bc-a708-f457615ca4c9
+Text: Snoopy attended on 28/11/2023 (Tuesday)
+Metadata: {'type': 'attendance', 'month': 11, 'date': '2023-11-28', 'year': 2023, 'invoice_number': 'INV-2023-11'}
+------------------------------------------------------------
+🔹 Document #430
+ID: 323cc597-54a3-4aed-8888-6a6bb6ae4b64
+Text: Snoopy attended on 10/12/2023 (Sunday)
+Metadata: {'invoice_number': 'INV-2023-12', 'type': 'attendance', 'date': '2023-12-10', 'month': 12, 'year': 2023}
+------------------------------------------------------------
+🔹 Document #431
+ID: 32648634-73c9-48ae-a894-685ced376b0d
+Text: Snoopy attended on 17/12/2023 (Sunday)
+Metadata: {'invoice_number': 'INV-2023-12', 'month': 12, 'date': '2023-12-17', 'year': 2023, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #432
+ID: 36e36c38-70de-4854-aa9d-92cb478a8b00
+Text: Snoopy attended on 24/12/2023 (Sunday)
+Metadata: {'invoice_number': 'INV-2023-12', 'year': 2023, 'month': 12, 'date': '2023-12-24', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #433
+ID: 9093b2b4-d9e0-427a-a002-553cc51ac86f
+Text: Snoopy attended on 28/12/2023 (Thursday)
+Metadata: {'type': 'attendance', 'year': 2023, 'invoice_number': 'INV-2023-12', 'month': 12, 'date': '2023-12-28'}
+------------------------------------------------------------
+🔹 Document #434
+ID: 1e7bba64-c821-4dce-87ac-18db331da6b5
+Text: Snoopy attended on 03/01/2024 (Wednesday)
+Metadata: {'invoice_number': 'INV-2024-01', 'type': 'attendance', 'date': '2024-01-03', 'year': 2024, 'month': 1}
+------------------------------------------------------------
+🔹 Document #435
+ID: 5a7a8f07-5093-4b9a-88db-633b1dc9aa52
+Text: Snoopy attended on 10/01/2024 (Wednesday)
+Metadata: {'year': 2024, 'month': 1, 'date': '2024-01-10', 'invoice_number': 'INV-2024-01', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #436
+ID: e85129cf-007b-4f90-8d3a-1c58ec2618fd
+Text: Snoopy attended on 24/01/2024 (Wednesday)
+Metadata: {'date': '2024-01-24', 'year': 2024, 'type': 'attendance', 'month': 1, 'invoice_number': 'INV-2024-01'}
+------------------------------------------------------------
+🔹 Document #437
+ID: aca57374-2d1e-46d7-b584-06b725283866
+Text: Snoopy attended on 28/01/2024 (Sunday)
+Metadata: {'type': 'attendance', 'invoice_number': 'INV-2024-01', 'year': 2024, 'date': '2024-01-28', 'month': 1}
+------------------------------------------------------------
+🔹 Document #438
+ID: 018bbbe7-a862-4101-aa42-37aa76747cbc
+Text: Snoopy attended on 03/02/2024 (Saturday)
+Metadata: {'type': 'attendance', 'year': 2024, 'date': '2024-02-03', 'invoice_number': 'INV-2024-02', 'month': 2}
+------------------------------------------------------------
+🔹 Document #439
+ID: 717094a1-44ce-4125-bf3a-57187f8c91e8
+Text: Snoopy attended on 10/02/2024 (Saturday)
+Metadata: {'date': '2024-02-10', 'year': 2024, 'invoice_number': 'INV-2024-02', 'type': 'attendance', 'month': 2}
+------------------------------------------------------------
+🔹 Document #440
+ID: 1c847c31-8d49-428c-a3bd-c8f0125dd5f4
+Text: Snoopy attended on 24/02/2024 (Saturday)
+Metadata: {'date': '2024-02-24', 'month': 2, 'type': 'attendance', 'year': 2024, 'invoice_number': 'INV-2024-02'}
+------------------------------------------------------------
+🔹 Document #441
+ID: 8bd566d4-381f-41d9-b306-36d94f5a8f7a
+Text: Snoopy attended on 28/02/2024 (Wednesday)
+Metadata: {'year': 2024, 'invoice_number': 'INV-2024-02', 'month': 2, 'date': '2024-02-28', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #442
+ID: 47aeef50-df63-4cfe-81f2-72cd92ad92da
+Text: Snoopy attended on 03/03/2024 (Sunday)
+Metadata: {'year': 2024, 'month': 3, 'invoice_number': 'INV-2024-03', 'type': 'attendance', 'date': '2024-03-03'}
+------------------------------------------------------------
+🔹 Document #443
+ID: 952c0b4a-4d2a-46b1-b164-7583428a3139
+Text: Snoopy attended on 10/03/2024 (Sunday)
+Metadata: {'date': '2024-03-10', 'month': 3, 'invoice_number': 'INV-2024-03', 'type': 'attendance', 'year': 2024}
+------------------------------------------------------------
+🔹 Document #444
+ID: c31f371d-994d-427c-aa03-67ed559b8fbe
+Text: Snoopy attended on 17/03/2024 (Sunday)
+Metadata: {'month': 3, 'type': 'attendance', 'invoice_number': 'INV-2024-03', 'year': 2024, 'date': '2024-03-17'}
+------------------------------------------------------------
+🔹 Document #445
+ID: 1679805b-4b7d-4058-87ec-c967e40dadd2
+Text: Snoopy attended on 24/03/2024 (Sunday)
+Metadata: {'year': 2024, 'month': 3, 'type': 'attendance', 'invoice_number': 'INV-2024-03', 'date': '2024-03-24'}
+------------------------------------------------------------
+🔹 Document #446
+ID: e2a247e3-3a38-4d89-9dcd-630bce4e78b8
+Text: Snoopy attended on 03/04/2024 (Wednesday)
+Metadata: {'date': '2024-04-03', 'type': 'attendance', 'month': 4, 'invoice_number': 'INV-2024-04', 'year': 2024}
+------------------------------------------------------------
+🔹 Document #447
+ID: aea3b813-62c8-40aa-a81f-d1e234e00629
+Text: Snoopy attended on 10/04/2024 (Wednesday)
+Metadata: {'year': 2024, 'date': '2024-04-10', 'type': 'attendance', 'month': 4, 'invoice_number': 'INV-2024-04'}
+------------------------------------------------------------
+🔹 Document #448
+ID: f90c13b6-7cd9-445a-99de-20de9d94b518
+Text: Snoopy attended on 17/04/2024 (Wednesday)
+Metadata: {'month': 4, 'invoice_number': 'INV-2024-04', 'year': 2024, 'date': '2024-04-17', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #449
+ID: 0e052c7d-9bd6-47f9-9689-9eece53c1a40
+Text: Snoopy attended on 28/04/2024 (Sunday)
+Metadata: {'year': 2024, 'date': '2024-04-28', 'invoice_number': 'INV-2024-04', 'type': 'attendance', 'month': 4}
+------------------------------------------------------------
+🔹 Document #450
+ID: a0b0a264-8cd3-43fa-ab99-ae8ec6c5f836
+Text: Snoopy attended on 03/05/2024 (Friday)
+Metadata: {'year': 2024, 'date': '2024-05-03', 'type': 'attendance', 'invoice_number': 'INV-2024-05', 'month': 5}
+------------------------------------------------------------
+🔹 Document #451
+ID: 81f04f35-339d-4927-9a4d-5bc53d0173cb
+Text: Snoopy attended on 10/05/2024 (Friday)
+Metadata: {'invoice_number': 'INV-2024-05', 'type': 'attendance', 'month': 5, 'year': 2024, 'date': '2024-05-10'}
+------------------------------------------------------------
+🔹 Document #452
+ID: 0f3d9b92-5dbc-415b-8e2b-10cfcc90f018
+Text: Snoopy attended on 17/05/2024 (Friday)
+Metadata: {'invoice_number': 'INV-2024-05', 'month': 5, 'type': 'attendance', 'year': 2024, 'date': '2024-05-17'}
+------------------------------------------------------------
+🔹 Document #453
+ID: 25b999e0-c625-4f4f-a000-8ad00cd3cbc9
+Text: Snoopy attended on 28/05/2024 (Tuesday)
+Metadata: {'date': '2024-05-28', 'month': 5, 'year': 2024, 'type': 'attendance', 'invoice_number': 'INV-2024-05'}
+------------------------------------------------------------
+🔹 Document #454
+ID: 56391525-8cc5-4be1-a8cb-a1f7e456dda6
+Text: Snoopy attended on 03/06/2024 (Monday)
+Metadata: {'date': '2024-06-03', 'month': 6, 'year': 2024, 'invoice_number': 'INV-2024-06', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #455
+ID: 64a21550-4350-49a6-9587-6891f50b5a20
+Text: Snoopy attended on 10/06/2024 (Monday)
+Metadata: {'date': '2024-06-10', 'type': 'attendance', 'year': 2024, 'invoice_number': 'INV-2024-06', 'month': 6}
+------------------------------------------------------------
+🔹 Document #456
+ID: 8c7b1318-99f9-4178-b4ea-e1b13fa61854
+Text: Snoopy attended on 24/06/2024 (Monday)
+Metadata: {'date': '2024-06-24', 'month': 6, 'invoice_number': 'INV-2024-06', 'type': 'attendance', 'year': 2024}
+------------------------------------------------------------
+🔹 Document #457
+ID: 56fdec6e-745d-4351-a319-34d2e63ed4f1
+Text: Snoopy attended on 28/06/2024 (Friday)
+Metadata: {'year': 2024, 'month': 6, 'date': '2024-06-28', 'type': 'attendance', 'invoice_number': 'INV-2024-06'}
+------------------------------------------------------------
+🔹 Document #458
+ID: 365fa80a-62ff-4230-b947-fac0371274c8
+Text: Snoopy attended on 10/07/2024 (Wednesday)
+Metadata: {'type': 'attendance', 'date': '2024-07-10', 'year': 2024, 'month': 7, 'invoice_number': 'INV-2024-07'}
+------------------------------------------------------------
+🔹 Document #459
+ID: a25777f4-9522-44d1-89c0-da63c8ded37e
+Text: Snoopy attended on 17/07/2024 (Wednesday)
+Metadata: {'date': '2024-07-17', 'invoice_number': 'INV-2024-07', 'month': 7, 'type': 'attendance', 'year': 2024}
+------------------------------------------------------------
+🔹 Document #460
+ID: b1112f3b-7ad5-43d8-bdc6-098a27f5b1e5
+Text: Snoopy attended on 24/07/2024 (Wednesday)
+Metadata: {'invoice_number': 'INV-2024-07', 'type': 'attendance', 'year': 2024, 'month': 7, 'date': '2024-07-24'}
+------------------------------------------------------------
+🔹 Document #461
+ID: d8a8fb90-1633-403f-9cfb-b7a95b377831
+Text: Snoopy attended on 28/07/2024 (Sunday)
+Metadata: {'date': '2024-07-28', 'invoice_number': 'INV-2024-07', 'year': 2024, 'type': 'attendance', 'month': 7}
+------------------------------------------------------------
+🔹 Document #462
+ID: 21f74b1f-b12c-415d-bfdd-8da8349ae1e2
+Text: Snoopy attended on 03/08/2024 (Saturday)
+Metadata: {'invoice_number': 'INV-2024-08', 'date': '2024-08-03', 'type': 'attendance', 'year': 2024, 'month': 8}
+------------------------------------------------------------
+🔹 Document #463
+ID: ce7c50b4-1768-4890-a157-fee584ddbfab
+Text: Snoopy attended on 10/08/2024 (Saturday)
+Metadata: {'date': '2024-08-10', 'invoice_number': 'INV-2024-08', 'type': 'attendance', 'year': 2024, 'month': 8}
+------------------------------------------------------------
+🔹 Document #464
+ID: 03327db6-a360-46a2-a235-61c9953fd8ef
+Text: Snoopy attended on 24/08/2024 (Saturday)
+Metadata: {'type': 'attendance', 'date': '2024-08-24', 'year': 2024, 'invoice_number': 'INV-2024-08', 'month': 8}
+------------------------------------------------------------
+🔹 Document #465
+ID: 0875c962-2ad0-4526-ad23-ec7104be7b1e
+Text: Snoopy attended on 28/08/2024 (Wednesday)
+Metadata: {'date': '2024-08-28', 'invoice_number': 'INV-2024-08', 'year': 2024, 'month': 8, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #466
+ID: 3607bd57-6728-4175-b27b-0a175d230038
+Text: Snoopy attended on 03/09/2024 (Tuesday)
+Metadata: {'date': '2024-09-03', 'type': 'attendance', 'year': 2024, 'invoice_number': 'INV-2024-09', 'month': 9}
+------------------------------------------------------------
+🔹 Document #467
+ID: 183ef54b-01af-4522-a87e-4917868a211e
+Text: Snoopy attended on 10/09/2024 (Tuesday)
+Metadata: {'month': 9, 'invoice_number': 'INV-2024-09', 'date': '2024-09-10', 'year': 2024, 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #468
+ID: ecab714e-6be8-4b90-8238-679c927c48f6
+Text: Snoopy attended on 17/09/2024 (Tuesday)
+Metadata: {'invoice_number': 'INV-2024-09', 'year': 2024, 'type': 'attendance', 'month': 9, 'date': '2024-09-17'}
+------------------------------------------------------------
+🔹 Document #469
+ID: 53b1d24f-ee02-4117-a88b-2c20d4e68a1c
+Text: Snoopy attended on 24/09/2024 (Tuesday)
+Metadata: {'date': '2024-09-24', 'type': 'attendance', 'year': 2024, 'month': 9, 'invoice_number': 'INV-2024-09'}
+------------------------------------------------------------
+🔹 Document #470
+ID: 70977e4e-5204-43ca-a912-96f3f94c61ee
+Text: Snoopy attended on 10/10/2024 (Thursday)
+Metadata: {'invoice_number': 'INV-2024-10', 'month': 10, 'year': 2024, 'date': '2024-10-10', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #471
+ID: b9714b74-209a-41a6-b02b-fc6d6580767d
+Text: Snoopy attended on 17/10/2024 (Thursday)
+Metadata: {'date': '2024-10-17', 'type': 'attendance', 'month': 10, 'invoice_number': 'INV-2024-10', 'year': 2024}
+------------------------------------------------------------
+🔹 Document #472
+ID: f4a20e40-1437-4a8a-8496-f1018fabee82
+Text: Snoopy attended on 24/10/2024 (Thursday)
+Metadata: {'year': 2024, 'month': 10, 'type': 'attendance', 'invoice_number': 'INV-2024-10', 'date': '2024-10-24'}
+------------------------------------------------------------
+🔹 Document #473
+ID: 4f050c41-b76d-4850-95f3-7109ab54b92c
+Text: Snoopy attended on 28/10/2024 (Monday)
+Metadata: {'type': 'attendance', 'date': '2024-10-28', 'year': 2024, 'month': 10, 'invoice_number': 'INV-2024-10'}
+------------------------------------------------------------
+🔹 Document #474
+ID: 7196b942-d2c1-4ee5-8286-a13ccd6df599
+Text: Snoopy attended on 03/11/2024 (Sunday)
+Metadata: {'year': 2024, 'month': 11, 'date': '2024-11-03', 'invoice_number': 'INV-2024-11', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #475
+ID: 36d693cd-d989-4c1d-aad5-09be8a6b0523
+Text: Snoopy attended on 10/11/2024 (Sunday)
+Metadata: {'year': 2024, 'month': 11, 'date': '2024-11-10', 'type': 'attendance', 'invoice_number': 'INV-2024-11'}
+------------------------------------------------------------
+🔹 Document #476
+ID: a0c01988-0910-405e-beb3-c12eb980fbc9
+Text: Snoopy attended on 24/11/2024 (Sunday)
+Metadata: {'year': 2024, 'invoice_number': 'INV-2024-11', 'month': 11, 'date': '2024-11-24', 'type': 'attendance'}
+------------------------------------------------------------
+🔹 Document #477
+ID: 3f0a83cc-c843-471c-8d96-d5472fc48433
+Text: Snoopy attended on 28/11/2024 (Thursday)
+Metadata: {'year': 2024, 'type': 'attendance', 'month': 11, 'invoice_number': 'INV-2024-11', 'date': '2024-11-28'}
+------------------------------------------------------------
+🔹 Document #478
+ID: 3fc58844-1a5e-4f0c-8df7-6611a851cc34
+Text: Snoopy attended on 10/12/2024 (Tuesday)
+Metadata: {'type': 'attendance', 'month': 12, 'date': '2024-12-10', 'year': 2024, 'invoice_number': 'INV-2024-12'}
+------------------------------------------------------------
+🔹 Document #479
+ID: a86cc5e9-7187-427a-9330-fe911523ec8a
+Text: Snoopy attended on 17/12/2024 (Tuesday)
+Metadata: {'date': '2024-12-17', 'invoice_number': 'INV-2024-12', 'type': 'attendance', 'year': 2024, 'month': 12}
+------------------------------------------------------------
+🔹 Document #480
+ID: f609aaa3-4ece-4170-a8a0-e28108e4d6e9
+Text: Snoopy attended on 24/12/2024 (Tuesday)
+Metadata: {'type': 'attendance', 'date': '2024-12-24', 'year': 2024, 'month': 12, 'invoice_number': 'INV-2024-12'}
+------------------------------------------------------------
+🔹 Document #481
+ID: 3b705807-0660-49a4-984f-0261e17ff88f
+Text: Snoopy attended on 28/12/2024 (Saturday)
+Metadata: {'month': 12, 'type': 'attendance', 'year': 2024, 'invoice_number': 'INV-2024-12', 'date': '2024-12-28'}
+------------------------------------------------------------
+
